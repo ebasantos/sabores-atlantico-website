@@ -1,0 +1,15 @@
+/* folha única do site, ligada por <link> no index.html (nunca importada pelo JS) */
+@import './fontes.css';
+@import './base.css';
+@import '../sections/topo.css';
+@import '../sections/hero.css';
+@import '../sections/manifesto.css';
+@import '../sections/letreiro.css';
+@import '../sections/dia.css';
+@import '../sections/carta.css';
+@import '../sections/revenda.css';
+@import '../sections/adesivos.css';
+@import '../sections/onde.css';
+@import '../sections/faq.css';
+@import '../sections/frase.css';
+@import '../sections/rodape.css';

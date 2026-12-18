@@ -1,0 +1,62 @@
+/* Adesivos: a folha de adesivos da marca numa faixa chocolate, logo abaixo do quadro da casa. Cada adesivo é um botão
+   que se arrasta e se joga (src/motion/adesivos.js); --x e --y dizem onde fica o meio dele na faixa (fração da largura
+   e da altura), --w a largura (em % da altura da faixa) e --r o giro. Sem JS, ficam parados no lugar. */
+.adesivos { position: relative; background: var(--fundo); padding: var(--vao) var(--margem) clamp(110px, 10vw, 150px); }
+.adesivos__faixa {
+  --alto: min(500px, max(380px, 56svh));
+  position: relative; max-width: 1520px; height: var(--alto); margin: 0 auto;
+  background: var(--tinta); border-radius: var(--raio); overflow: hidden; isolation: isolate;
+}
+.adesivo {
+  position: absolute; left: calc(var(--x) * 100%); top: calc(var(--y) * 100%);
+  width: calc(var(--w) * var(--alto) / 100); padding: 0; border: 0; margin: 0;
+  background: none; color: inherit; cursor: grab;
+  transform: translate(-50%, -50%) rotate(var(--r, 0deg));
+  touch-action: pan-y; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none;
+  border-radius: 18px;
+}
+/* o JS assume a posição (left/top no canto e o transform por quadro) */
+.adesivo.is-vivo { left: 0; top: 0; will-change: transform; }
+.adesivo img, .adesivo svg {
+  display: block; width: 100%; height: auto; pointer-events: none; -webkit-user-drag: none;
+  transition: transform 0.35s var(--curva);
+}
+@media (hover: hover) { .adesivo:hover img, .adesivo:hover svg { transform: scale(1.05) rotate(-2deg); } }
+.adesivo.is-pega { cursor: grabbing; }
+.adesivo.is-pega img, .adesivo.is-pega svg { transform: scale(1.09) rotate(-3deg); transition-duration: 0.2s; }
+.adesivo:active img, .adesivo:active svg { transition-duration: 0.2s; }
+.adesivo:focus-visible { outline: 2px solid var(--fundo); outline-offset: 6px; }
+.adesivo__selo-texto { font-family: var(--titulo); font-weight: 600; }
+.adesivo__selo-h { font-family: var(--titulo); font-weight: 700; }
+
+/* os desenhos viram adesivo: a placa nata com a borda grossa em volta (o selo já é redondo, vai sem placa) */
+.adesivo:not(.adesivo--selo) img {
+  background: var(--fundo); border-radius: 26px; padding: 12%; box-sizing: border-box;
+  box-shadow: 0 0 0 5px #FFF9EC;
+}
+.adesivo--selo img { border-radius: 50%; }
+/* a folha no desktop */
+.adesivo--selo { --x: 0.09; --y: 0.42; --w: 34; --r: -9deg; }
+.adesivo--azulejo { --x: 0.085; --y: 0.85; --w: 16; --r: 12deg; }
+.adesivo--gemas { --x: 0.22; --y: 0.22; --w: 22; --r: 8deg; }
+.adesivo--cana { --x: 0.215; --y: 0.7; --w: 23; --r: -6deg; }
+.adesivo--pastel { --x: 0.37; --y: 0.48; --w: 40; --r: -5deg; }
+.adesivo--vinho { --x: 0.51; --y: 0.4; --w: 17; --r: 9deg; }
+.adesivo--bacalhau { --x: 0.63; --y: 0.25; --w: 30; --r: -10deg; }
+.adesivo--mordido { --x: 0.665; --y: 0.72; --w: 36; --r: 6deg; }
+.adesivo--taca { --x: 0.8; --y: 0.32; --w: 15; --r: -8deg; }
+.adesivo--azeite { --x: 0.915; --y: 0.5; --w: 17; --r: 10deg; }
+@media (max-aspect-ratio: 3/4) {
+  .adesivos { padding-bottom: 96px; }
+  .adesivos__faixa { --alto: min(620px, max(440px, 74svh)); }
+  .adesivo--selo { --x: 0.25; --y: 0.17; --w: 26; --r: -9deg; }
+  .adesivo--gemas { --x: 0.7; --y: 0.13; --w: 16; --r: 8deg; }
+  .adesivo--vinho { --x: 0.9; --y: 0.33; --w: 11; --r: 9deg; }
+  .adesivo--pastel { --x: 0.37; --y: 0.45; --w: 26; --r: -5deg; }
+  .adesivo--azulejo { --x: 0.72; --y: 0.42; --w: 11; --r: 12deg; }
+  .adesivo--cana { --x: 0.16; --y: 0.68; --w: 15; --r: -6deg; }
+  .adesivo--bacalhau { --x: 0.58; --y: 0.65; --w: 20; --r: -10deg; }
+  .adesivo--taca { --x: 0.9; --y: 0.66; --w: 10; --r: -8deg; }
+  .adesivo--mordido { --x: 0.32; --y: 0.88; --w: 22; --r: 6deg; }
+  .adesivo--azeite { --x: 0.78; --y: 0.88; --w: 11; --r: 10deg; }
+}

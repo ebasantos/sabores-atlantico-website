@@ -1,0 +1,8 @@
+/* As duas fontes da marca, servidas do próprio site (SIL Open Font License, via @fontsource): DynaPuff no nome e nos
+   títulos, Montserrat no texto. O 700 da DynaPuff bloqueia (a abertura enche o nome com ele); os outros trocam. */
+@font-face { font-family: 'DynaPuff'; src: url('/fonts/dynapuff-latin-700-normal.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: block; }
+@font-face { font-family: 'DynaPuff'; src: url('/fonts/dynapuff-latin-600-normal.woff2') format('woff2'); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: 'DynaPuff'; src: url('/fonts/dynapuff-latin-500-normal.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Montserrat'; src: url('/fonts/montserrat-latin-600-normal.woff2') format('woff2'); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Montserrat'; src: url('/fonts/montserrat-latin-500-normal.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Montserrat'; src: url('/fonts/montserrat-latin-400-normal.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }

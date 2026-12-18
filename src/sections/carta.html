@@ -1,0 +1,54 @@
+<section class="carta" id="produtos" aria-labelledby="carta-titulo" data-cena data-teto>
+  <h2 class="oculto" id="carta-titulo">Produtos</h2>
+
+  <!-- cena presa: o pastel no meio, a lista dos dois lados e as quatro linhas da casa no pé. As quatro listas moram no
+       mesmo lugar, como as faces de prismas: cada linha é um prisma de quatro faces (uma por linha da casa) que gira
+       com a rolagem, em onda (src/motion/carta.js). A linha da vez enche de cobalto de baixo para cima no pé.
+       Preços e itens que a casa ainda não mandou ficam [preencher]. -->
+  <div class="carta__preso">
+    <div class="carta__xicara" data-palco="carta" aria-hidden="true"></div>
+    <div class="carta__quadro">
+      <ul class="carta__lista" id="doces" data-grupo="0" aria-label="Doces">
+        <li class="carta__item"><span class="carta__nome">Pastel de nata</span><span class="carta__preco">[preço]</span><span class="carta__desc">Massa folhada que estala, creme de gemas e o topo caramelizado.</span></li>
+        <li class="carta__item"><span class="carta__nome">Caixinha com 6</span><span class="carta__preco">[preço]</span><span class="carta__desc">Seis pastéis na embalagem da casa, para levar ou presentear.</span></li>
+      </ul>
+      <ul class="carta__lista" id="salgados" data-grupo="1" aria-label="Salgados">
+        <li class="carta__item"><span class="carta__nome">Bolinho de bacalhau</span><span class="carta__preco">[preço]</span><span class="carta__desc">O clássico português, dourado por fora.</span></li>
+        <li class="carta__item"><span class="carta__nome">Salgados portugueses</span><span class="carta__preco">[preço]</span><span class="carta__desc">[preencher com os salgados da linha]</span></li>
+      </ul>
+      <ul class="carta__lista" id="vinhos" data-grupo="2" aria-label="Vinhos">
+        <li class="carta__item"><span class="carta__nome">Vinhos portugueses</span><span class="carta__preco">[preço]</span><span class="carta__desc">Rótulos selecionados de Portugal: [preencher].</span></li>
+        <li class="carta__item"><span class="carta__nome">Para a mesa</span><span class="carta__preco"></span><span class="carta__desc">Com o bacalhau, com o queijo, com a conversa.</span></li>
+      </ul>
+      <ul class="carta__lista" id="azeites" data-grupo="3" aria-label="Azeites">
+        <li class="carta__item"><span class="carta__nome">Azeites portugueses</span><span class="carta__preco">[preço]</span><span class="carta__desc">Rótulos selecionados de Portugal: [preencher].</span></li>
+        <li class="carta__item"><span class="carta__nome">Para regar</span><span class="carta__preco"></span><span class="carta__desc">No bacalhau, no pão quente, na salada.</span></li>
+      </ul>
+    </div>
+    <nav class="carta__abas" aria-label="Linhas de produto">
+      <a class="carta__aba" href="#doces" data-aba="0" aria-current="true">Doces<span class="carta__cheia" aria-hidden="true">Doces</span></a>
+      <a class="carta__aba" href="#salgados" data-aba="1">Salgados<span class="carta__cheia" aria-hidden="true">Salgados</span></a>
+      <a class="carta__aba carta__aba--vinho" href="#vinhos" data-aba="2">Vinhos<span class="carta__cheia" aria-hidden="true">Vinhos</span></a>
+      <a class="carta__aba carta__aba--azeite" href="#azeites" data-aba="3">Azeites<span class="carta__cheia" aria-hidden="true">Azeites</span></a>
+    </nav>
+  </div>
+
+  <!-- os desenhos de cada linha no ar em volta do pastel (src/motion/ar.js): uma camada por baixo do canvas e outra
+       por cima; na troca, os da linha anterior sobem e saem pelo alto e os da seguinte sobem do pé da tela -->
+  <div class="carta__ares" aria-hidden="true">
+    <div class="carta__ar carta__ar--atras">
+      <img class="peca c0-azulejo" data-grupo="0" data-z="0.6" data-src="assets/ilustra/azulejo.svg" alt="" decoding="async">
+      <img class="peca c1-azulejo" data-grupo="1" data-z="0.6" data-src="assets/ilustra/azulejo.svg" alt="" decoding="async">
+      <img class="peca c2-taca-longe" data-grupo="2" data-z="0.7" data-src="assets/ilustra/taca.svg" alt="" decoding="async">
+      <img class="peca c3-azulejo" data-grupo="3" data-z="0.6" data-src="assets/ilustra/azulejo.svg" alt="" decoding="async">
+    </div>
+    <div class="carta__ar carta__ar--frente">
+      <img class="peca c0-cana" data-grupo="0" data-z="1.25" data-src="assets/ilustra/cana.svg" alt="" decoding="async">
+      <img class="peca c0-gemas" data-grupo="0" data-z="1.15" data-src="assets/ilustra/gemas.svg" alt="" decoding="async">
+      <img class="peca c1-bacalhau" data-grupo="1" data-z="1.25" data-src="assets/ilustra/bacalhau.svg" alt="" decoding="async">
+      <img class="peca c2-vinho" data-grupo="2" data-z="1.25" data-src="assets/ilustra/vinho.svg" alt="" decoding="async">
+      <img class="peca c2-taca" data-grupo="2" data-z="1.1" data-src="assets/ilustra/taca.svg" alt="" decoding="async">
+      <img class="peca c3-azeite" data-grupo="3" data-z="1.25" data-src="assets/ilustra/azeite.svg" alt="" decoding="async">
+    </div>
+  </div>
+</section>

@@ -3,20 +3,25 @@
 Landing page da Sabores do Atlântico (Maringá-PR): pastel de nata, salgados, vinhos e azeites portugueses.
 
 ## Rodar localmente
-Site estático, sem build:
+Vite (sem framework) + GSAP + Lenis + Three.js:
 
 ```bash
-cd src && python3 -m http.server 8790
-# abrir http://localhost:8790
+npm install
+npm run dev      # http://localhost:5173
+npm run build    # gera dist/
 ```
 
 ## Site publicado
 https://ebasantos.github.io/sabores-atlantico-website/
 
-Para atualizar depois de commitar na `main`: `./publicar.sh` (envia a pasta `src/` para a branch `gh-pages`).
+Para atualizar: `./publicar.sh` (roda o build e envia o `dist/` para a branch `gh-pages`).
 
 ## Estrutura
-- `src/` — site publicado (HTML, CSS, JS, assets). A raiz do deploy é `src/`.
+- `index.html` — o `<head>` (SEO) e a ordem das seções.
+- `src/sections/` — uma seção por arquivo (HTML + CSS).
+- `src/gl/` — o pastel de nata em 3D, gerado em código (`pastel.js`), e o palco Three.js (`palco.js`).
+- `src/motion/` — animações presas à rolagem.
+- `public/` — fontes, ilustrações, marca, robots e sitemap.
 - `docs/brand/` — branding book e brief da marca.
 - `docs/design/` — plano de design e revisões do cliente.
 - `docs/seo/` — palavras-chave, head e dados estruturados.

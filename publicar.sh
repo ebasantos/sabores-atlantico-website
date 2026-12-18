@@ -1,9 +1,18 @@
 #!/usr/bin/env bash
-# Publica a pasta src/ no GitHub Pages (branch gh-pages).
-# Uso: ./publicar.sh   (depois de commitar as mudanças na main)
+# Publica o site no GitHub Pages (branch gh-pages): gera o dist/ com o Vite e envia só ele.
+# Uso: ./publicar.sh   (não depende de commit na main; o gh-pages recebe apenas o site pronto)
 set -euo pipefail
 cd "$(dirname "$0")"
-git subtree split --prefix src -b gh-pages-tmp >/dev/null
-git push -f origin gh-pages-tmp:gh-pages
-git branch -D gh-pages-tmp >/dev/null
+REMOTO="$(git remote get-url origin)"
+npm run build
+touch dist/.nojekyll
+TMP="$(mktemp -d)"
+cp -R dist/. "$TMP/"
+cd "$TMP"
+git init -q -b gh-pages
+git add -A
+git commit -qm "Publica o site ($(date +%Y-%m-%d))"
+git push -f "$REMOTO" gh-pages:gh-pages
+cd - >/dev/null
+rm -rf "$TMP"
 echo "Publicado: https://ebasantos.github.io/sabores-atlantico-website/"

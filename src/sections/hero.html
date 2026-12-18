@@ -1,0 +1,51 @@
+<section class="hero" id="inicio" aria-label="Sabores do Atlântico, pastel de nata em Maringá">
+  <!-- o sol dourado atrás do pastel, nascendo por trás do nome (o Atlântico ao amanhecer), com o anel de texto girando
+       devagar em volta. Fica abaixo do nome e do canvas -->
+  <div class="hero__sol" aria-hidden="true">
+    <svg viewBox="-100 -100 200 200" focusable="false">
+      <defs>
+        <radialGradient id="hero-sol" cx="0" cy="-12" r="92" gradientUnits="userSpaceOnUse">
+          <stop offset="0" stop-color="#FCEBC2"/>
+          <stop offset="0.62" stop-color="#F6D998"/>
+          <stop offset="1" stop-color="#EFC877"/>
+        </radialGradient>
+        <path id="hero-anel" d="M0,-90.5A90.5,90.5 0 1 1 0,90.5A90.5,90.5 0 1 1 0,-90.5"/>
+      </defs>
+      <circle r="81" fill="url(#hero-sol)"/>
+      <circle r="85" fill="none" stroke="#1E3F8F" stroke-width="0.7" stroke-dasharray="1.6 2.4" opacity="0.55"/>
+      <g class="hero__anel">
+        <text><textPath href="#hero-anel" textLength="566" lengthAdjust="spacing">PASTEL DE NATA • SABORES DO ATLÂNTICO • DE PORTUGAL PARA O BRASIL •&#160;</textPath></text>
+      </g>
+    </svg>
+  </div>
+  <h1 class="hero__nome">
+    <span class="oculto">Sabores do Atlântico: pastel de nata em Maringá</span>
+    <span class="hero__vazio" aria-hidden="true">Sabores</span>
+    <span class="hero__cheio" aria-hidden="true">Sabores</span>
+  </h1>
+  <div class="hero__xicara" data-palco="hero" aria-hidden="true"></div>
+  <!-- a chamada: o que é, em uma frase, e os dois caminhos (ver os produtos, revender) -->
+  <div class="hero__intro">
+    <p class="hero__chapeu">Pastel de nata · Maringá</p>
+    <p class="hero__texto">Massa folhada que estala, creme de gemas e o topo queimadinho do forno. De Portugal para o Brasil.</p>
+    <div class="hero__botoes">
+      <a class="botao" href="#produtos">Ver produtos</a>
+      <a class="botao botao--linha" href="#revenda">Quero revender</a>
+    </div>
+  </div>
+  <!-- o que faz um pastel de nata, no ar em volta dele: o açúcar da cana do Brasil, as gemas de Portugal, o azulejo e as
+       outras linhas da casa. .atras passa por baixo do pastel; data-z é a profundidade -->
+  <div class="hero__ar" aria-hidden="true">
+    <img class="peca peca--azulejo-a atras" data-z="0.6" src="/assets/ilustra/azulejo.svg" alt="" decoding="async">
+    <img class="peca peca--azulejo-b atras" data-z="0.65" src="/assets/ilustra/azulejo.svg" alt="" decoding="async">
+    <img class="peca peca--azeite atras" data-z="0.8" src="/assets/ilustra/azeite.svg" alt="" decoding="async">
+    <img class="peca peca--cana" data-z="1.3" src="/assets/ilustra/cana.svg" alt="" decoding="async">
+    <img class="peca peca--gemas" data-z="1.2" src="/assets/ilustra/gemas.svg" alt="" decoding="async">
+    <img class="peca peca--vinho" data-z="1.05" src="/assets/ilustra/vinho.svg" alt="" decoding="async">
+    <img class="peca peca--brilho peca--b1" data-z="0.9" src="/assets/ilustra/brilho-ouro.svg" alt="" decoding="async">
+    <img class="peca peca--brilho peca--b2" data-z="1.1" src="/assets/ilustra/brilho-azul.svg" alt="" decoding="async">
+    <img class="peca peca--brilho peca--b3" data-z="0.75" src="/assets/ilustra/brilho-azul.svg" alt="" decoding="async">
+    <img class="peca peca--brilho peca--b4" data-z="1.25" src="/assets/ilustra/brilho-ouro.svg" alt="" decoding="async">
+    <img class="peca peca--brilho peca--b5" data-z="0.85" src="/assets/ilustra/brilho-ouro.svg" alt="" decoding="async">
+  </div>
+</section>

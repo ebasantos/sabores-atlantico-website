@@ -31,7 +31,9 @@ Etapas 1 e 2 podem rodar em paralelo.
 
 ## Convenções
 - Brief da marca: `docs/brand/brief.md` (resumo do `branding-book.pdf`). Ler antes de qualquer tarefa.
-- Stack: site estático sem build — HTML + CSS próprio (tokens em `src/css/tokens.css`) + JS vanilla. Animações com GSAP + ScrollTrigger e Lenis via CDN.
+- Stack (v3): Vite sem framework + GSAP + Lenis + Three.js. `index.html` tem o head e a ordem das seções (`<!-- @secao nome -->`); cada seção em `src/sections/nome.html|.css`; cores em papéis em `src/styles/base.css`. O pastel 3D é procedural (`src/gl/pastel.js`) e percorre a página pelas âncoras `data-palco`. Publicar: `./publicar.sh` (build + gh-pages).
+- Caminhos de imagem nas seções sempre relativos (`assets/...`), nunca `/assets/...`: o site roda numa subpasta no GitHub Pages.
+- O código-base veio de um template pago (`site-template/`, fora do git): nunca commitar o template nem o prompt dele.
 - Nunca escrever "Pastéis de Belém" (marca registrada). Usar "pastel de nata".
 - Idioma do site: português (pt-BR).
 - Dados reais do negócio (endereço, telefone, horários, cardápio) nunca são inventados: usar placeholders `[ASSIM]`.

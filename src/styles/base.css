@@ -1,0 +1,117 @@
+/* Paleta em papéis (docs/brand/brief.md): o fundo é a nata e o cobalto é a tinta (letras, botões, o nome gigante).
+   O caramelo é o destaque (preços, filetes), o bordô só aparece na linha de vinhos. */
+:root {
+  --fundo: #F7EFDD;       /* nata: o fundo do site */
+  --tinta: #1E3F8F;       /* azul cobalto: letras, botões, o nome */
+  --tinta-2: #152C6B;     /* o cobalto escuro do anel do selo: hover do botão */
+  --vazio: #EDE1C6;       /* o nome antes de encher, tom sobre tom na nata */
+  --faixa: #C98A2E;       /* caramelo: a faixa do letreiro e os destaques */
+  --caramelo: #C98A2E;
+  --bordo: #6B1E2E;
+  --azeite: #8A5A14;
+  --fundo-escuro: #152C6B;
+  --cobalto: #1E3F8F;      /* o azul fixo, para o que fica azul mesmo dentro do tema bordô */
+  --apagado: rgba(30, 63, 143, 0.16);
+  --titulo: 'DynaPuff', system-ui, sans-serif;
+  --sans: 'Montserrat', system-ui, sans-serif;
+  --margem: 3.4vw;
+  --raio: 22px;
+  --vao: 14px;
+  --curva: cubic-bezier(0.22, 1, 0.36, 1);
+  /* o nome do hero de margem a margem: a tinta de "Sabores" em DynaPuff 700 tem 4,174 em de largura */
+  --nome: calc((100vw - 2 * var(--margem)) / 4.174);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html {
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+  scrollbar-width: none;
+  background: var(--fundo);
+  color: var(--tinta);
+}
+html::-webkit-scrollbar { display: none; }
+body {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 17px;
+  line-height: 1.5;
+  background: var(--fundo);
+  cursor: default;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+img, svg, canvas { display: block; max-width: 100%; }
+h1, h2, h3, p { margin: 0; padding: 0; }
+a { color: inherit; }
+button, input { font: inherit; color: inherit; }
+::selection { background: var(--tinta); color: var(--fundo); }
+html.is-girando, html.is-girando * { cursor: grabbing !important; }
+
+.pular {
+  position: fixed; left: 12px; top: 12px; z-index: 100; padding: 13px 18px;
+  background: var(--tinta); color: var(--fundo); font: 600 14px/1 var(--sans); text-decoration: none;
+  border-radius: 999px; transform: translateY(-160%); transition: transform 0.25s var(--curva);
+}
+.pular:focus-visible { transform: none; outline: 2px solid var(--tinta); outline-offset: 3px; }
+
+/* o palco 3D fica por cima do nome e por baixo do topo. lvh: no celular a barra do navegador some e volta rolando,
+   e o buffer do WebGL não pode ser refeito no meio da rolagem */
+.palco {
+  position: fixed; top: 0; left: 0; width: 100%; height: 100%; height: 100lvh;
+  z-index: 3; pointer-events: none;
+}
+
+.oculto {
+  position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+/* botão em pílula: chocolate com a letra no creme do fundo; no hover o chocolate ao leite sobe de baixo, no clique afunda */
+.botao {
+  position: relative; display: inline-flex; align-items: center; justify-content: center;
+  height: 46px; padding: 0 24px; border-radius: 999px; overflow: hidden; isolation: isolate;
+  background: var(--tinta); color: var(--fundo);
+  font: 600 15px/1 var(--sans); letter-spacing: 0.01em; text-decoration: none; white-space: nowrap;
+  transition: transform 0.25s var(--curva);
+}
+.botao::before {
+  content: ''; position: absolute; inset: 0; z-index: -1; border-radius: inherit; background: var(--tinta-2);
+  transform: translateY(101%); transition: transform 0.45s var(--curva);
+}
+@media (hover: hover) { .botao:hover::before { transform: none; } }
+.botao:active { transform: translateY(1px) scale(0.985); }
+.botao:focus-visible { outline: 2px solid var(--tinta); outline-offset: 3px; }
+
+/* barra de rolagem própria: pílula que aparece ao rolar e some parada */
+.sbar {
+  position: fixed; top: 8px; right: 5px; bottom: 8px; width: 8px; z-index: 50;
+  opacity: 0; transition: opacity 0.4s;
+}
+.sbar.is-on { opacity: 1; }
+@media (hover: hover) { .sbar:hover { opacity: 1; } }
+.sbar.is-none { display: none; }
+.sbar__thumb {
+  width: 5px; margin-left: auto; border-radius: 99px; background: rgba(30, 63, 143, 0.38);
+  transition: width 0.2s;
+}
+.sbar.is-drag .sbar__thumb { width: 8px; }
+@media (hover: hover) { .sbar:hover .sbar__thumb { width: 8px; } }
+
+/* botão de contorno (no cartão nata) e botão claro (sobre o caramelo e o cobalto) */
+.botao--linha { background: transparent; color: var(--tinta); box-shadow: inset 0 0 0 2px var(--tinta); }
+.botao--linha::before { background: var(--tinta); }
+@media (hover: hover) { .botao--linha:hover { color: var(--fundo); } }
+.botao--claro { background: var(--fundo); color: var(--tinta); }
+.botao--claro::before { background: #fff; }
+
+/* tema bordô: de "Onde comprar" até o rodapé, o fundo vira bordô e a tinta vira branco quente, para separar o fim da
+   página do azul do resto. Troca só os papéis: tudo que usa --fundo/--tinta acompanha (botões, nome, frase, FAQ) */
+.tema-bordo {
+  --fundo: #6B1E2E;
+  --tinta: #FFF8EE;
+  --tinta-2: #F2DFC4;
+  --vazio: #7A2A3A;
+  --apagado: rgba(255, 248, 238, 0.22);
+  background: var(--fundo); color: var(--tinta);
+}

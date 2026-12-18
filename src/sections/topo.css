@@ -1,0 +1,31 @@
+/* topo: logo à esquerda, links e o botão à direita. Some rolando para baixo e volta rolando para cima, já com fundo */
+.topo {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 20;
+  display: flex; align-items: center; gap: 36px;
+  padding: 20px var(--margem);
+  color: var(--tinta);
+  transition: transform 0.55s var(--curva), opacity 0.5s, background-color 0.4s;
+}
+.topo.is-fora { transform: translateY(-110%); }
+.topo.is-fundo { background: var(--fundo); }
+/* a caixa do logo passa 9 px acima e abaixo da letra (o toque pega 44 px no celular), devolvidos pela margem */
+.topo__logo {
+  padding: 9px 6px; margin: -9px auto -9px -6px;
+  font: 700 29px/1 var(--titulo); letter-spacing: -0.02em; text-decoration: none;
+  border-radius: 6px; transition: opacity 0.25s;
+}
+.topo__logo img { height: 44px; width: auto; }
+@media (max-width: 760px) { .topo__logo img { height: 36px; } }
+@media (hover: hover) { .topo__logo:hover { opacity: 0.72; } }
+.topo__links { display: flex; gap: 32px; font: 600 15px/1 var(--sans); }
+.topo__links a { text-decoration: none; border-radius: 4px; opacity: 0.78; transition: opacity 0.25s; }
+@media (hover: hover) { .topo__links a:hover { opacity: 1; } }
+.topo a:focus-visible { outline: 2px solid var(--tinta); outline-offset: 4px; }
+.topo .topo__logo:focus-visible { outline-offset: 0; }
+
+@media (max-width: 760px) {
+  .topo { padding: 16px 20px; gap: 16px; }
+  .topo__links { display: none; }
+  .topo__logo { font-size: 26px; }
+  .topo .botao { height: 40px; padding: 0 18px; font-size: 14px; }
+}
