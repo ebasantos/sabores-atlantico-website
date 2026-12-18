@@ -1,0 +1,5 @@
+# Sabores do Atlântico — substituir [DOMINIO] pelo domínio final (sem https://)
+User-agent: *
+Allow: /
+
+Sitemap: https://[DOMINIO]/sitemap.xml

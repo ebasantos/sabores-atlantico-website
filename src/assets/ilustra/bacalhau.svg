@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="t-bacalhau">
+  <title id="t-bacalhau">Três bolinhos de bacalhau dourados e crocantes, um partido ao meio mostrando as lascas, com rodela de limão</title>
+  <defs>
+    <clipPath id="bac-forma"><path d="M-170 0C-100 -130 100 -130 170 0C100 130 -100 130 -170 0Z"/></clipPath>
+    <clipPath id="bac-metade"><rect x="-200" y="-140" width="220" height="280"/></clipPath>
+    <g id="bac-bolinho">
+      <path d="M-170 0C-100 -130 100 -130 170 0C100 130 -100 130 -170 0Z" fill="#D9963A"/>
+      <g clip-path="url(#bac-forma)" stroke="none">
+        <ellipse cx="30" cy="80" rx="200" ry="60" fill="#B46A1F"/>
+        <ellipse cx="-40" cy="-52" rx="96" ry="26" fill="#ECB65C"/>
+        <circle cx="-56" cy="-66" r="3" fill="#F6D58E"/>
+        <circle cx="-137" cy="7" r="3" fill="#8E4F14"/>
+        <circle cx="-132" cy="-16" r="3" fill="#8E4F14"/>
+        <circle cx="16" cy="-84" r="3" fill="#F6D58E"/>
+        <circle cx="27" cy="-83" r="5" fill="#F6D58E"/>
+        <circle cx="18" cy="-70" r="3.5" fill="#8E4F14"/>
+        <circle cx="13" cy="13" r="3.5" fill="#F6D58E"/>
+        <circle cx="-127" cy="14" r="4" fill="#8E4F14"/>
+        <circle cx="21" cy="23" r="5" fill="#8E4F14"/>
+        <circle cx="89" cy="-7" r="4" fill="#8E4F14"/>
+        <circle cx="-64" cy="56" r="3.5" fill="#F6D58E"/>
+        <circle cx="-2" cy="-30" r="4" fill="#8E4F14"/>
+        <circle cx="35" cy="-81" r="5" fill="#F6D58E"/>
+        <circle cx="-107" cy="-30" r="5" fill="#8E4F14"/>
+        <circle cx="85" cy="14" r="4" fill="#8E4F14"/>
+        <circle cx="62" cy="18" r="5" fill="#F6D58E"/>
+        <circle cx="-74" cy="37" r="3" fill="#8E4F14"/>
+        <circle cx="74" cy="-36" r="5" fill="#F6D58E"/>
+        <circle cx="-69" cy="-22" r="4" fill="#F6D58E"/>
+        <circle cx="-153" cy="-7" r="3" fill="#8E4F14"/>
+        <circle cx="-2" cy="-54" r="3.5" fill="#8E4F14"/>
+        <circle cx="76" cy="-19" r="3" fill="#8E4F14"/>
+        <circle cx="-107" cy="-19" r="3.5" fill="#8E4F14"/>
+        <circle cx="-71" cy="-16" r="5" fill="#8E4F14"/>
+        <circle cx="-104" cy="-51" r="3" fill="#8E4F14"/>
+        <circle cx="-5" cy="17" r="4" fill="#8E4F14"/>
+        <circle cx="-42" cy="13" r="3" fill="#8E4F14"/>
+        <circle cx="-14" cy="70" r="5" fill="#F6D58E"/>
+        <circle cx="-33" cy="-20" r="5" fill="#8E4F14"/>
+        <circle cx="-128" cy="-26" r="3" fill="#8E4F14"/>
+        <circle cx="120" cy="22" r="4" fill="#8E4F14"/>
+        <circle cx="146" cy="19" r="3" fill="#8E4F14"/>
+        <circle cx="-123" cy="-2" r="5" fill="#8E4F14"/>
+        <circle cx="-5" cy="-79" r="4" fill="#8E4F14"/>
+        <circle cx="77" cy="-4" r="3.5" fill="#F6D58E"/>
+        <circle cx="5" cy="-56" r="4" fill="#F6D58E"/>
+        <circle cx="-113" cy="8" r="4" fill="#8E4F14"/>
+        <circle cx="63" cy="-45" r="3.5" fill="#8E4F14"/>
+        <circle cx="-46" cy="-53" r="4" fill="#F6D58E"/>
+        <circle cx="44" cy="22" r="3.5" fill="#8E4F14"/>
+        <circle cx="102" cy="46" r="3.5" fill="#8E4F14"/>
+        <circle cx="6" cy="-27" r="3" fill="#8E4F14"/>
+        <circle cx="93" cy="-5" r="4" fill="#8E4F14"/>
+        <circle cx="-17" cy="83" r="4" fill="#8E4F14"/>
+        <circle cx="-10" cy="-31" r="3" fill="#8E4F14"/>
+        <circle cx="-7" cy="29" r="3" fill="#F6D58E"/>
+      </g>
+      <path d="M-170 0C-100 -130 100 -130 170 0C100 130 -100 130 -170 0Z" fill="none"/>
+      <path d="M-96 -52Q-60 -76 -14 -80" fill="none" stroke="#F7EFDD" stroke-width="10"/>
+      <circle cx="12" cy="-80" r="5" fill="#F7EFDD" stroke="none"/>
+    </g>
+  </defs>
+  <g stroke="#152C6B" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+    <!-- vapor -->
+    <g fill="none" stroke-width="7" opacity=".9">
+      <path d="M300 150Q280 120 300 92Q320 64 300 36"/>
+      <path d="M372 132Q352 104 372 78Q390 54 372 34"/>
+      <path d="M520 160Q500 130 520 104Q540 78 520 52"/>
+    </g>
+    <!-- sombra -->
+    <ellipse cx="400" cy="560" rx="340" ry="18" fill="#152C6B" opacity=".14" stroke="none"/>
+    <!-- limao -->
+    <g transform="translate(640 430)">
+      <circle r="116" fill="#E8C33A"/>
+      <circle r="98" fill="#FFF6D6" stroke-width="5"/>
+      <g fill="#F5D75E" stroke="#F0E3B0" stroke-width="4">
+        <path d="M0 0L0 -88A88 88 0 0 1 62 -62Z"/>
+        <path d="M0 0L62 -62A88 88 0 0 1 88 0Z"/>
+        <path d="M0 0L88 0A88 88 0 0 1 62 62Z"/>
+        <path d="M0 0L62 62A88 88 0 0 1 0 88Z"/>
+        <path d="M0 0L0 88A88 88 0 0 1 -62 62Z"/>
+        <path d="M0 0L-62 62A88 88 0 0 1 -88 0Z"/>
+        <path d="M0 0L-88 0A88 88 0 0 1 -62 -62Z"/>
+        <path d="M0 0L-62 -62A88 88 0 0 1 0 -88Z"/>
+      </g>
+      <circle r="12" fill="#FFF6D6" stroke="none"/>
+      <path d="M-70 -76Q-40 -96 -6 -100" fill="none" stroke="#FFF6D6" stroke-width="9"/>
+    </g>
+    <!-- bolinhos inteiros -->
+    <use href="#bac-bolinho" transform="translate(230 440) rotate(-6)"/>
+    <use href="#bac-bolinho" transform="translate(420 300) rotate(8) scale(.96)"/>
+    <!-- bolinho partido -->
+    <g transform="translate(470 452) rotate(-4)">
+      <use href="#bac-bolinho" clip-path="url(#bac-metade)"/>
+      <path d="M20 -98C8 -98 8 98 20 98" fill="none"/>
+      <ellipse cx="20" cy="0" rx="40" ry="96" fill="#F3E3C3"/>
+      <ellipse cx="26" cy="4" rx="24" ry="72" fill="#FFF8EA" stroke="none"/>
+      <g fill="none" stroke="#C9A77A" stroke-width="6" transform="translate(22 0)">
+        <path d="M-12 -74q12 -10 24 0"/>
+        <path d="M-6 -46q14 -10 26 2"/>
+        <path d="M-16 -18q12 -10 24 0"/>
+        <path d="M-4 8q14 -10 26 2"/>
+        <path d="M-14 36q12 -10 24 0"/>
+        <path d="M-6 62q12 -8 22 2"/>
+      </g>
+      <g fill="#5B6B2A" stroke="none">
+        <circle cx="8" cy="-40" r="5"/><circle cx="34" cy="20" r="4.5"/><circle cx="14" cy="56" r="4"/><circle cx="36" cy="-66" r="3.5"/>
+      </g>
+      <path d="M2 -60Q-4 -20 2 20" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+    </g>
+  </g>
+</svg>

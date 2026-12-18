@@ -1,0 +1,265 @@
+/* ==========================================================================
+   Sabores do Atlântico — design tokens
+   Fonte: docs/brand/brief.md (branding book 2026) + docs/design/design-plan.md
+   Gerado pelo designer-web. Não editar à mão sem atualizar o design-plan.
+
+   Breakpoints (use em media queries; CSS custom properties não funcionam
+   dentro de @media):
+     --bp-sm  : 480px   telefones grandes
+     --bp-md  : 768px   tablet retrato
+     --bp-lg  : 1024px  tablet paisagem / notebook pequeno  (liga o pin horizontal da história)
+     --bp-xl  : 1280px  desktop
+     --bp-2xl : 1536px  desktop largo
+   Mobile first: escreva o padrão para < 480px e suba com min-width.
+   ========================================================================== */
+
+:root {
+  /* ------------------------------------------------------------------------
+     1. CORES — paleta fixa da marca (não alterar os hex)
+     Proporção de uso: 50% nata · 30% cobalto · 15% caramelo · 5% bordô.
+     Verde e amarelo existem só na bandeirola da logo: nunca usar na UI.
+     ------------------------------------------------------------------------ */
+  --cor-cobalto:          #1E3F8F; /* principal, o mar */
+  --cor-cobalto-escuro:   #152C6B; /* profundidade, anel do selo */
+  --cor-nata:             #F7EFDD; /* fundo, recheio e massa */
+  --cor-caramelo:         #C98A2E; /* topo queimado, selos, destaques */
+  --cor-bordo:            #6B1E2E; /* só linha de vinhos */
+  --cor-azeite:           #8A5A14; /* só linha de azeites (caramelo escuro) */
+
+  /* Variações tonais derivadas (mesma matiz, só luminosidade) */
+  --cor-tinta:            #0F1F4D; /* cobalto mais profundo: texto longo e texto sobre caramelo */
+  --cor-nata-profunda:    #EFE2C4; /* superfície alternada sobre nata (seção "onde comprar", painel Doces) */
+  --cor-nata-borda:       #E6D3AA; /* bordas e divisores sobre nata (decorativo, não é texto) */
+  --cor-caramelo-claro:   #E0A955; /* caramelo para texto/realce sobre fundos cobalto */
+  --cor-caramelo-texto:   #8A5A14; /* caramelo legível sobre nata (= tom do azeite) */
+  --cor-nata-suave:       #C9D3EC; /* texto secundário sobre cobalto */
+
+  /* Cores de fotografia (amostradas de nata-escorrendo.webp).
+     Uso EXCLUSIVO nas ilustrações SVG do creme (fio, gota, respingo),
+     para que o desenho case com a foto. Nunca em texto, botão ou fundo. */
+  --foto-creme:           #E7B537;
+  --foto-creme-brilho:    #F4D27A;
+  --foto-creme-sombra:    #C8960F;
+  --foto-queimado:        #5A3208; /* base das sombras quentes */
+
+  /* ------------------------------------------------------------------------
+     Contraste verificado (WCAG 2.x, luminância relativa). AA texto normal
+     exige 4.5:1; texto grande (>= 24px, ou >= 18.66px bold) exige 3:1.
+
+     SOBRE NATA #F7EFDD
+       tinta #0F1F4D ............ 13.86:1  AAA  texto longo (recomendado p/ corpo)
+       cobalto-escuro #152C6B ... 11.43:1  AAA  títulos, corpo
+       bordô #6B1E2E ............  9.91:1  AAA  só vinhos
+       cobalto #1E3F8F ..........  8.48:1  AAA  títulos, links
+       caramelo-texto #8A5A14 ...  5.16:1  AA   rótulos, datas, ênfase
+       caramelo #C98A2E .........  2.56:1  REPROVA para qualquer texto. Só decoração.
+     SOBRE NATA-PROFUNDA #EFE2C4
+       cobalto-escuro ........... 10.19:1  AAA
+       cobalto .................. 7.56:1   AAA
+       caramelo-texto ........... 4.60:1   AA (no limite: só >= 16px)
+     SOBRE COBALTO-ESCURO #152C6B
+       nata ..................... 11.43:1  AAA  títulos e corpo
+       nata-suave #C9D3EC .......  8.73:1  AAA  texto secundário
+       caramelo-claro #E0A955 ...  6.22:1  AA   anos, destaques, foco
+       caramelo #C98A2E .........  4.46:1  só texto GRANDE (>= 24px)
+     SOBRE COBALTO #1E3F8F
+       nata .....................  8.48:1  AAA
+       nata-suave ...............  6.48:1  AA
+       caramelo-claro ...........  4.61:1  AA (no limite)
+       caramelo .................  3.31:1  só texto GRANDE
+     SOBRE CARAMELO #C98A2E (botão primário)
+       tinta #0F1F4D ............  5.41:1  AA   USAR ESTA no botão
+       cobalto-escuro ...........  4.46:1  só se texto >= 18.66px bold
+       nata .....................  2.56:1  REPROVA. Nunca nata sobre caramelo.
+     SOBRE BORDÔ #6B1E2E:  nata 9.91:1 AAA
+     SOBRE AZEITE #8A5A14: nata 5.16:1 AA
+     ------------------------------------------------------------------------ */
+
+  /* Papéis semânticos */
+  --fundo-claro:          var(--cor-nata);
+  --fundo-claro-alt:      var(--cor-nata-profunda);
+  --fundo-escuro:         var(--cor-cobalto-escuro);
+  --fundo-escuro-alt:     var(--cor-cobalto);
+
+  --texto-sobre-claro:        var(--cor-tinta);
+  --titulo-sobre-claro:       var(--cor-cobalto-escuro);
+  --texto-destaque-claro:     var(--cor-caramelo-texto);
+  --texto-sobre-escuro:       var(--cor-nata);
+  --texto-secundario-escuro:  var(--cor-nata-suave);
+  --texto-destaque-escuro:    var(--cor-caramelo-claro);
+
+  --botao-primario-fundo:     var(--cor-caramelo);
+  --botao-primario-texto:     var(--cor-tinta);
+  --botao-primario-hover:     var(--cor-caramelo-claro); /* tinta sobre ele: 7.54:1 */
+  --botao-secundario-borda-escuro: var(--cor-nata);      /* contorno nata sobre cobalto */
+  --botao-secundario-borda-claro:  var(--cor-cobalto);   /* contorno cobalto sobre nata */
+
+  --foco-sobre-claro:     var(--cor-cobalto);        /* 8.48:1 contra nata */
+  --foco-sobre-escuro:    var(--cor-caramelo-claro); /* 6.22:1 contra cobalto-escuro */
+  --foco-largura:         3px;
+  --foco-offset:          3px;
+
+  /* Cor das linhas de produto (fundo da faixa; texto sempre nata, exceto Doces) */
+  --linha-doces:          var(--cor-caramelo);   /* texto: tinta (5.41:1) */
+  --linha-salgados:       var(--cor-cobalto);    /* texto: nata (8.48:1) */
+  --linha-vinhos:         var(--cor-bordo);      /* texto: nata (9.91:1) */
+  --linha-azeites:        var(--cor-azeite);     /* texto: nata (5.16:1) */
+
+  /* ------------------------------------------------------------------------
+     2. TIPOGRAFIA
+     Google Fonts:
+       DynaPuff:wght@500;600;700   (display: nome, títulos, palavras sensoriais)
+       Montserrat:wght@400;500;600 (texto, rótulos, botões)
+     font-display: swap. Pré-carregar DynaPuff 700 (usado no H1 do hero).
+     Nunca CAIXA ALTA em rótulos (regra anti-genérico do plano).
+     ------------------------------------------------------------------------ */
+  --fonte-display: "DynaPuff", "Baloo 2", "Trebuchet MS", system-ui, sans-serif;
+  --fonte-texto:   "Montserrat", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+
+  --peso-display-medio:   500;
+  --peso-display-semi:    600;
+  --peso-display-forte:   700;
+  --peso-texto:           400;
+  --peso-texto-medio:     500;
+  --peso-texto-semi:      600;
+
+  /* Escala modular 1.25 (terça maior) a partir de 1rem = 16px.
+     Tamanhos fluidos de 375px a 1440px de viewport. */
+  --fs-xs:    0.8rem;                                      /* 12.8px  notas legais apenas */
+  --fs-sm:    0.875rem;                                    /* 14px    rótulos, legendas */
+  --fs-base:  clamp(1rem, 0.95rem + 0.25vw, 1.125rem);     /* 16 → 18px corpo */
+  --fs-md:    clamp(1.125rem, 1.05rem + 0.35vw, 1.25rem);  /* 18 → 20px lead */
+  --fs-lg:    clamp(1.25rem, 1.1rem + 0.6vw, 1.5625rem);   /* 20 → 25px subtítulo */
+  --fs-xl:    clamp(1.5625rem, 1.3rem + 1.1vw, 1.953rem);  /* 25 → 31px título de bloco */
+  --fs-2xl:   clamp(1.953rem, 1.5rem + 2vw, 3.052rem);     /* 31 → 49px título de seção */
+  --fs-3xl:   clamp(2.441rem, 1.6rem + 3.6vw, 4.768rem);   /* 39 → 76px H1 / anos da história */
+  --fs-4xl:   clamp(3.052rem, 1.6rem + 6.2vw, 7.451rem);   /* 49 → 119px palavras sensoriais */
+
+  --lh-display:   1.02;  /* DynaPuff é redonda e alta: entrelinha curta */
+  --lh-titulo:    1.12;
+  --lh-texto:     1.6;
+  --lh-lead:      1.5;
+
+  --tracking-display: -0.01em;
+  --tracking-texto:   0;
+  --tracking-botao:   0.01em;
+
+  --medida-texto:  62ch; /* comprimento máximo de linha do corpo */
+  --medida-lead:   44ch;
+  --medida-titulo: 16ch;
+
+  /* ------------------------------------------------------------------------
+     3. ESPAÇAMENTO — grade de 8pt (4px só para ajuste fino)
+     ------------------------------------------------------------------------ */
+  --esp-0-5: 0.25rem; /*   4px */
+  --esp-1:   0.5rem;  /*   8px */
+  --esp-2:   1rem;    /*  16px */
+  --esp-3:   1.5rem;  /*  24px */
+  --esp-4:   2rem;    /*  32px */
+  --esp-5:   2.5rem;  /*  40px */
+  --esp-6:   3rem;    /*  48px */
+  --esp-8:   4rem;    /*  64px */
+  --esp-10:  5rem;    /*  80px */
+  --esp-12:  6rem;    /*  96px */
+  --esp-16:  8rem;    /* 128px */
+  --esp-20:  10rem;   /* 160px */
+
+  --secao-padding-y: clamp(var(--esp-10), 6vw + 2rem, var(--esp-20)); /* 80 → 160px */
+  --gutter:          clamp(var(--esp-2), 3vw, var(--esp-6));          /* 16 → 48px */
+  --container-max:   1280px;
+  --container-texto: 720px;
+
+  --alvo-toque:      44px; /* mínimo para qualquer controle interativo */
+  --barra-mobile-h:  64px; /* barra fixa inferior no mobile (CTAs) */
+  --header-h:        72px;
+
+  /* Tamanhos mínimos da marca (branding book) */
+  --logo-horizontal-min: 200px; /* largura; só sobre nata */
+  --selo-min:            120px; /* diâmetro */
+
+  /* ------------------------------------------------------------------------
+     4. RAIOS — hierarquia, não um raio único em tudo
+     ------------------------------------------------------------------------ */
+  --raio-sm:      6px;     /* campos de formulário */
+  --raio-md:      14px;    /* painéis pequenos */
+  --raio-lg:      32px;    /* painel Doces, faixas de produto */
+  --raio-pilula:  999px;   /* botões, header flutuante */
+  --raio-circulo: 50%;     /* selo, gota */
+
+  /* ------------------------------------------------------------------------
+     5. SOMBRAS QUENTES — base no marrom queimado do topo do pastel,
+     nunca cinza. Fotos recortadas usam filter: drop-shadow (respeita o recorte).
+     ------------------------------------------------------------------------ */
+  --sombra-foto-nata:
+    drop-shadow(0 24px 28px rgba(90, 50, 8, 0.28))
+    drop-shadow(0 6px 8px rgba(90, 50, 8, 0.22));
+  --sombra-foto-cobalto:
+    drop-shadow(0 30px 50px rgba(5, 12, 40, 0.55))
+    drop-shadow(0 0 60px rgba(224, 169, 85, 0.22)); /* halo de forno */
+  --sombra-foto-macro: drop-shadow(0 40px 60px rgba(90, 50, 8, 0.35));
+
+  --sombra-painel:    0 18px 40px -18px rgba(90, 50, 8, 0.35);
+  --sombra-botao:     0 6px 0 0 rgba(90, 50, 8, 0.35); /* "degrau" de forma assada */
+  --sombra-botao-ativo: 0 2px 0 0 rgba(90, 50, 8, 0.35);
+  --sombra-header:    0 10px 30px -12px rgba(21, 44, 107, 0.35);
+
+  /* Sombra elíptica de chão sob o pastel flutuante (usar como background) */
+  --sombra-chao: radial-gradient(closest-side, rgba(90, 50, 8, 0.35), rgba(90, 50, 8, 0) 100%);
+
+  /* Luz de forno: brilho quente atrás do pastel no hero (sobre cobalto) */
+  --luz-forno: radial-gradient(circle at 60% 55%, rgba(224, 169, 85, 0.30) 0%, rgba(201, 138, 46, 0.10) 35%, rgba(21, 44, 107, 0) 65%);
+
+  /* Brilho especular que varre a foto (mascarado pela própria foto) */
+  --brilho-especular: linear-gradient(105deg, rgba(255, 250, 235, 0) 35%, rgba(255, 250, 235, 0.55) 50%, rgba(255, 250, 235, 0) 65%);
+
+  /* ------------------------------------------------------------------------
+     6. Z-INDEX
+     ------------------------------------------------------------------------ */
+  --z-base:       0;
+  --z-foto:       10;  /* fotos e camadas de parallax */
+  --z-vapor:      15;  /* vapor e migalhas acima da foto */
+  --z-texto:      20;  /* palavras sensoriais acima da foto */
+  --z-onda:       30;  /* divisor de onda que cobre a seção anterior */
+  --z-barra:      40;  /* barra fixa de CTAs no mobile */
+  --z-header:     50;
+  --z-skip:       100; /* link "pular para o conteúdo" */
+
+  /* ------------------------------------------------------------------------
+     7. MOVIMENTO
+     CSS: use as cubic-bezier. GSAP: use o nome indicado no comentário.
+     ------------------------------------------------------------------------ */
+  --dur-micro:     160ms; /* hover, foco, pressionar */
+  --dur-curta:     280ms; /* menus, header aparecer/sumir */
+  --dur-media:     600ms; /* revelações pontuais */
+  --dur-longa:     900ms; /* entrada do hero, títulos */
+  --dur-vapor:     4200ms; /* ciclo de um fio de vapor (loop) */
+  --dur-brilho:    6000ms; /* intervalo do brilho especular (loop) */
+  --dur-flutuar:   7000ms; /* balanço do pastel no hero (yoyo) */
+
+  --ease-saida:    cubic-bezier(0.16, 1, 0.3, 1);      /* GSAP "expo.out"  : entradas */
+  --ease-suave:    cubic-bezier(0.65, 0, 0.35, 1);     /* GSAP "sine.inOut": loops, flutuar */
+  --ease-creme:    cubic-bezier(0.55, 0, 0.75, 0.25);  /* GSAP "power2.in" : gota que cai (acelera) */
+  --ease-carimbo:  cubic-bezier(0.34, 1.56, 0.64, 1);  /* GSAP "back.out(1.7)": selo carimbando */
+  --ease-linear:   linear;                             /* GSAP "none"      : todo scrub */
+
+  /* Scrub e pin (referência para o JS; ler via getComputedStyle se quiser) */
+  --scrub-suavidade: 1;      /* scrub: 1 (segundos de "atraso" macio) */
+  --pin-mordida-desktop: 350; /* % da altura da viewport */
+  --pin-mordida-mobile:  250;
+  --zoom-max-desktop: 2.3;   /* não passar: a foto tem 1200px; acima disso pixeliza */
+  --zoom-max-mobile:  1.8;
+}
+
+/* Movimento reduzido: zera durações e loops. O JS também deve checar
+   matchMedia('(prefers-reduced-motion: reduce)') e não criar pins/scrubs. */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-micro: 0ms;
+    --dur-curta: 0ms;
+    --dur-media: 0ms;
+    --dur-longa: 0ms;
+    --dur-vapor: 0ms;
+    --dur-brilho: 0ms;
+    --dur-flutuar: 0ms;
+  }
+}

@@ -1,0 +1,769 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add("js")</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pastel de Nata em Maringá | Sabores do Atlântico</title>
+<meta name="description" content="Pastel de nata artesanal em Maringá: massa folhada crocante e creme dourado, quentinho do forno. Descubra onde comprar ou seja revendedor oficial da marca.">
+<!-- TODO cliente: substituir [DOMINIO] pelo domínio final (sem https://) -->
+<link rel="canonical" href="https://[DOMINIO]/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#1E3F8F">
+
+<!-- Favicons -->
+<link rel="icon" type="image/png" sizes="32x32" href="assets/brand/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/brand/favicon-180.png">
+
+<!-- Imagem do hero (LCP) -->
+<link rel="preload" as="image" href="assets/img/nata-inteira.webp"
+      imagesrcset="assets/img/nata-inteira-800.webp 800w, assets/img/nata-inteira.webp 1200w"
+      imagesizes="(min-width: 1024px) 760px, 92vw" fetchpriority="high">
+
+<!-- Google Fonts (DynaPuff + Montserrat) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@500;600;700&family=Montserrat:wght@400;500;600&display=swap">
+
+<!-- Estilos -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.css">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/main.css">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Sabores do Atlântico">
+<meta property="og:url" content="https://[DOMINIO]/">
+<meta property="og:title" content="Pastel de nata de verdade, aqui em Maringá | Sabores do Atlântico">
+<meta property="og:description" content="Massa folhada que estala, creme que derrete e o topo caramelizado no ponto. Portugal e Brasil no mesmo sabor. Prove ou seja revendedor oficial.">
+<meta property="og:image" content="https://[DOMINIO]/assets/brand/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="Pastel de nata partido ao meio com o creme escorrendo, ao lado do selo Sabores do Atlântico">
+
+<!-- Twitter / X Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pastel de nata de verdade, aqui em Maringá | Sabores do Atlântico">
+<meta name="twitter:description" content="Massa folhada que estala, creme que derrete e o topo caramelizado no ponto. Portugal e Brasil no mesmo sabor.">
+<meta name="twitter:image" content="https://[DOMINIO]/assets/brand/og-image.jpg">
+<meta name="twitter:image:alt" content="Pastel de nata partido ao meio com o creme escorrendo, ao lado do selo Sabores do Atlântico">
+
+<!-- JSON-LD (Bakery). Fonte: docs/seo/head.html. O texto da FAQ visível é idêntico ao FAQPage. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://[DOMINIO]/#organization",
+      "name": "Sabores do Atlântico",
+      "url": "https://[DOMINIO]/",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://[DOMINIO]/#logo",
+        "url": "https://[DOMINIO]/assets/brand/selo-512.png",
+        "width": 512,
+        "height": 512,
+        "caption": "Selo Sabores do Atlântico"
+      },
+      "image": { "@id": "https://[DOMINIO]/#logo" },
+      "slogan": "Portugal e Brasil no mesmo sabor.",
+      "description": "Produção e distribuição de pastel de nata e produtos portugueses (doces, salgados, vinhos e azeites) em Maringá-PR, para consumidores e revendedores.",
+      "areaServed": { "@type": "Country", "name": "Brasil" },
+      "sameAs": [
+        "[INSTAGRAM]"
+      ]
+    },
+    {
+      "@type": "Bakery",
+      "@id": "https://[DOMINIO]/#bakery",
+      "name": "Sabores do Atlântico",
+      "url": "https://[DOMINIO]/",
+      "image": [
+        "https://[DOMINIO]/assets/brand/og-image.jpg",
+        "https://[DOMINIO]/assets/img/nata-inteira.webp",
+        "https://[DOMINIO]/assets/img/nata-trio.webp"
+      ],
+      "logo": { "@id": "https://[DOMINIO]/#logo" },
+      "description": "Pastel de nata artesanal, com massa folhada crocante e creme de ovos, além de bolinho de bacalhau, vinhos e azeites portugueses. Portugal e Brasil no mesmo sabor.",
+      "slogan": "Portugal e Brasil no mesmo sabor.",
+      "servesCuisine": ["Portuguesa", "Doces portugueses"],
+      "telephone": "[TELEFONE]",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "[ENDEREÇO]",
+        "addressLocality": "Maringá",
+        "addressRegion": "PR",
+        "postalCode": "[CEP]",
+        "addressCountry": "BR"
+      },
+      "areaServed": [
+        { "@type": "City", "name": "Maringá" },
+        { "@type": "Country", "name": "Brasil" }
+      ],
+      "parentOrganization": { "@id": "https://[DOMINIO]/#organization" },
+      "sameAs": [
+        "[INSTAGRAM]"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://[DOMINIO]/#website",
+      "url": "https://[DOMINIO]/",
+      "name": "Sabores do Atlântico",
+      "inLanguage": "pt-BR",
+      "publisher": { "@id": "https://[DOMINIO]/#organization" }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://[DOMINIO]/#webpage",
+      "url": "https://[DOMINIO]/",
+      "name": "Pastel de Nata em Maringá | Sabores do Atlântico",
+      "description": "Pastel de nata artesanal em Maringá: massa folhada crocante e creme dourado, quentinho do forno. Descubra onde comprar ou seja revendedor oficial da marca.",
+      "inLanguage": "pt-BR",
+      "isPartOf": { "@id": "https://[DOMINIO]/#website" },
+      "about": { "@id": "https://[DOMINIO]/#bakery" },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://[DOMINIO]/assets/brand/og-image.jpg",
+        "width": 1200,
+        "height": 630
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://[DOMINIO]/#faq",
+      "url": "https://[DOMINIO]/#faq",
+      "inLanguage": "pt-BR",
+      "isPartOf": { "@id": "https://[DOMINIO]/#webpage" },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "O que é pastel de nata?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "É um doce português feito com massa folhada bem fina e recheio de creme de ovos, à base de gemas, açúcar e leite. Vai ao forno muito quente até a massa ficar crocante e o topo ganhar manchinhas caramelizadas. Nasceu da tradição dos doces conventuais de Portugal e costuma ser servido com canela por cima."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual a diferença entre pastel de nata e outras tortinhas de creme?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A base é massa folhada, em várias camadas que estalam na mordida, e não massa podre ou de biscoito, como na maioria das tortinhas. O creme leva gemas e é assado em temperatura alta, o que deixa o centro cremoso e o topo queimadinho. É essa combinação de crocante, cremoso e caramelizado que define o pastel de nata."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como aquecer o pastel de nata?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O ideal é o forno convencional ou a airfryer, pré-aquecidos a cerca de 180 °C, por poucos minutos, só até a massa voltar a ficar crocante. Evite o micro-ondas: ele amolece o folhado. Sirva morno, com canela ou açúcar de confeiteiro a gosto."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como conservar o pastel de nata?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O pastel de nata é mais gostoso no dia em que é feito. Se sobrar, guarde em pote fechado na geladeira e aqueça antes de servir para recuperar a crocância. Respeite sempre a validade e as instruções indicadas na embalagem."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Onde comprar o pastel de nata da Sabores do Atlântico em Maringá?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Você encontra nossos pastéis de nata nos pontos de venda parceiros: [LISTA DE PONTOS DE VENDA]. Também pode falar com a gente pelo WhatsApp [WHATSAPP] para saber o ponto mais perto de você."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como faço para revender o pastel de nata na minha padaria, café ou empório?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "É só chamar a gente no WhatsApp [WHATSAPP]. O revendedor recebe o pastel de nata, embalagens padronizadas (caixinha de 6, sacola e lacre), expositor de balcão, adesivo de vitrine \"Revendedor Oficial\" e artes prontas para o Instagram. Condições comerciais e pedido mínimo: [CONDIÇÕES COMERCIAIS]."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<!-- Scripts (defer: a página aparece completa sem depender deles) -->
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
+<script defer src="js/main.js"></script>
+</head>
+<body>
+
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- Símbolos SVG reutilizados (ícones de traço 24×24, stroke 2) -->
+<svg class="simbolos" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-whatsapp" viewBox="0 0 24 24">
+    <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3.5 20.5l1.3-4.1A8.5 8.5 0 1 1 8 19.4Z"/>
+      <path d="M9 8.6c.2-.5.6-.8 1-.8l1 2.1-.7.9c.6 1.2 1.5 2.1 2.7 2.7l.9-.7 2.1 1c0 .4-.3.8-.8 1-2.9.8-7-3.3-6.2-6.2Z"/>
+    </g>
+  </symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24">
+    <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/>
+    </g>
+  </symbol>
+  <symbol id="i-email" viewBox="0 0 24 24">
+    <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/>
+    </g>
+  </symbol>
+  <symbol id="i-seta-baixo" viewBox="0 0 24 24">
+    <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/>
+  </symbol>
+</svg>
+
+<!-- ============================== HEADER ============================== -->
+<header class="cabecalho" data-cabecalho>
+  <div class="cabecalho-pilula">
+    <a class="cabecalho-logo" href="#inicio" aria-label="Sabores do Atlântico, voltar ao início">
+      <img src="assets/brand/logo-horizontal.webp" alt="Sabores do Atlântico" width="1575" height="448" decoding="async">
+    </a>
+    <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu" data-menu-botao>
+      <svg class="menu-icone menu-icone--abrir" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <svg class="menu-icone menu-icone--fechar" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <nav class="menu" id="menu-principal" aria-label="Principal" data-menu>
+      <ul class="menu-lista">
+        <li><a class="menu-link" href="#produtos">Produtos</a></li>
+        <li><a class="menu-link" href="#origem">A história</a></li>
+        <li><a class="menu-link" href="#onde-comprar">Onde comprar</a></li>
+        <li><a class="botao botao--primario menu-cta" href="#revendedor">Quero revender</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo" tabindex="-1">
+
+<!-- ============================== 1. HERO ============================== -->
+<section class="hero tema-escuro" id="inicio" aria-labelledby="hero-titulo" data-hero>
+  <div class="hero-luz" aria-hidden="true"></div>
+
+  <div class="container hero-texto">
+    <h1 class="hero-titulo" id="hero-titulo">
+      <span class="h1-slogan">
+        <span class="linha"><span class="linha-in" data-hero-linha>Portugal e Brasil</span></span>
+        <span class="linha"><span class="linha-in" data-hero-linha>no mesmo sabor.</span></span>
+      </span>
+      <span class="h1-apoio" data-hero-entra>Pastel de nata de verdade, aqui em Maringá.</span>
+    </h1>
+    <p class="hero-lead" data-hero-entra>Massa folhada que estala, creme de gemas que derrete. E, para acompanhar, bolinho de bacalhau, vinho e azeite de Portugal.</p>
+    <div class="hero-acoes" data-hero-entra>
+      <a class="botao botao--primario" href="#onde-comprar">Onde comprar</a>
+      <a class="botao botao--contorno-nata" href="#revendedor">Quero revender</a>
+    </div>
+  </div>
+
+  <svg class="hero-onda" viewBox="0 0 1440 200" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+    <path d="M0 120C160 40 330 20 520 70s330 120 520 90 290-110 400-120v240H0Z"/>
+  </svg>
+
+  <!-- Foto real do pastel: só aqui no hero. Gira e aproxima com o scroll e sai com o hero. -->
+  <div class="hero-prato">
+    <div class="hero-pastel" data-hero-pastel>
+      <div class="hero-pastel-entra" data-hero-pastel-entra>
+        <img class="hero-pastel-img"
+             src="assets/img/nata-inteira.webp"
+             srcset="assets/img/nata-inteira-800.webp 800w, assets/img/nata-inteira.webp 1200w"
+             sizes="(min-width: 1024px) 560px, 78vw"
+             width="1200" height="1078"
+             alt="Pastel de nata partido ao meio, com creme dourado escorrendo da massa folhada crocante e topo caramelizado"
+             fetchpriority="high" decoding="async">
+        <svg class="vapor" viewBox="0 0 160 180" aria-hidden="true" focusable="false" data-vapor>
+          <path class="vapor-fio" pathLength="1" d="M40 175 C 20 140, 60 120, 40 90 S 60 40, 40 5"/>
+          <path class="vapor-fio" pathLength="1" d="M80 175 C 60 145, 100 120, 80 90 S 100 45, 80 10"/>
+          <path class="vapor-fio" pathLength="1" d="M120 175 C 100 140, 140 120, 120 90 S 140 40, 120 5"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 2. MURAL ============================== -->
+<section class="mural" id="mesa" aria-labelledby="mural-titulo" data-mural>
+  <div class="container mural-grade">
+    <div class="mural-cabeca">
+      <h2 class="titulo-secao" id="mural-titulo">À mesa portuguesa</h2>
+      <p class="texto mural-texto">Pastel de nata com café, bolinho de bacalhau com um tinto, pão quente com azeite. Tudo o que faz uma mesa portuguesa, agora em Maringá.</p>
+    </div>
+
+    <!-- Pastel ilustrado no prato: é o objeto que viaja até o passo Doces da vitrine.
+         Sem parallax nem rotação no .prato-base: o JS mede este retângulo. -->
+    <div class="mural-prato">
+      <div class="prato-base" data-prato>
+        <span class="prato" aria-hidden="true"></span>
+        <span class="viajante" data-viajante>
+          <img class="viajante-img" src="assets/ilustra/pastel-nata.svg" width="400" height="300" loading="lazy" decoding="async"
+               alt="Ilustração de pastel de nata inteiro com folhado em espiral e topo queimado" data-viajante-nata>
+        </span>
+      </div>
+      <p class="prato-legenda">Acabou de sair do forno.</p>
+    </div>
+
+    <div class="cartao cartao--azulejo" aria-hidden="true" data-speed="1.15"></div>
+
+    <figure class="cartao cartao--polaroide cartao--azeite" data-speed="0.85" data-tilt>
+      <img src="assets/ilustra/azeite.svg" width="400" height="800" loading="lazy" decoding="async"
+           alt="Ilustração de garrafa de azeite português dourado com azeitonas na base">
+      <figcaption class="cartao-legenda">Azeite no pão, ainda quente.</figcaption>
+    </figure>
+
+    <figure class="cartao cartao--polaroide cartao--vinho" data-speed="0.9" data-tilt>
+      <img src="assets/ilustra/vinho.svg" width="400" height="800" loading="lazy" decoding="async"
+           alt="Ilustração de garrafa de vinho tinto português ao lado de uma taça servida">
+      <figcaption class="cartao-legenda">Um tinto para a conversa.</figcaption>
+    </figure>
+
+    <figure class="cartao cartao--polaroide cartao--bacalhau" data-speed="1.1" data-tilt>
+      <img src="assets/ilustra/bacalhau.svg" width="800" height="600" loading="lazy" decoding="async"
+           alt="Ilustração de três bolinhos de bacalhau dourados, um partido ao meio, com rodela de limão">
+      <figcaption class="cartao-legenda">Bolinho de bacalhau, crocante.</figcaption>
+    </figure>
+
+    <p class="cartao cartao--bilhete" data-speed="1.2" data-tilt>Chegou fresquinho.</p>
+
+    <figure class="cartao cartao--selo" data-speed="0.95" data-tilt>
+      <img src="assets/brand/selo.webp" width="1106" height="1106" loading="lazy" decoding="async"
+           alt="Selo Sabores do Atlântico">
+      <figcaption class="cartao-legenda">De Portugal para o Brasil.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============================== 3. VITRINE ============================== -->
+<section class="vitrine" id="produtos" aria-labelledby="vitrine-titulo">
+  <div class="container vitrine-cabeca">
+    <h2 class="titulo-secao" id="vitrine-titulo">Mais sabores de Portugal na nossa mesa.</h2>
+  </div>
+
+  <div class="vitrine-palco" data-vitrine>
+
+    <article class="passo passo--doces" id="passo-doces" aria-labelledby="passo-doces-titulo" data-passo>
+      <p class="passo-palavra" aria-hidden="true" data-palavra>NATA</p>
+      <div class="passo-produto">
+        <img src="assets/ilustra/pastel-mordido.svg" width="400" height="300" loading="lazy" decoding="async"
+             alt="Ilustração de pastel de nata mordido com o creme escorrendo" data-produto data-produto-doces>
+        <span class="passo-cartao passo-cartao--a" aria-hidden="true" data-passo-cartao><img src="assets/ilustra/cana.svg" width="300" height="300" loading="lazy" decoding="async" alt=""></span>
+        <span class="passo-cartao passo-cartao--b" aria-hidden="true" data-passo-cartao><img src="assets/ilustra/gemas.svg" width="300" height="300" loading="lazy" decoding="async" alt=""></span>
+      </div>
+      <div class="passo-texto" data-passo-texto>
+        <h3 class="passo-titulo" id="passo-doces-titulo">Doces</h3>
+        <p class="passo-desc">Pastel de nata: folhado que estala, creme que escorre.</p>
+        <!-- TODO cliente: número do WhatsApp (formato 55DDDNUMERO) -->
+        <a class="botao botao--tinta" href="https://wa.me/[WHATSAPP]?text=Ol%C3%A1!%20Quero%20pedir%20pastel%20de%20nata." target="_blank" rel="noopener">
+          <svg class="botao-icone" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg>
+          Pedir pelo WhatsApp
+        </a>
+      </div>
+    </article>
+
+    <article class="passo passo--salgados" id="passo-salgados" aria-labelledby="passo-salgados-titulo" data-passo>
+      <p class="passo-palavra" aria-hidden="true" data-palavra>BACALHAU</p>
+      <div class="passo-produto passo-produto--largo">
+        <img src="assets/ilustra/bacalhau.svg" width="800" height="600" loading="lazy" decoding="async"
+             alt="Ilustração de três bolinhos de bacalhau dourados, um partido mostrando as lascas, com rodela de limão" data-produto>
+        <span class="passo-cartao passo-cartao--a passo-cartao--azulejo" aria-hidden="true" data-passo-cartao></span>
+        <span class="passo-cartao passo-cartao--b passo-cartao--bilhete" aria-hidden="true" data-passo-cartao>crocante</span>
+      </div>
+      <div class="passo-texto" data-passo-texto>
+        <h3 class="passo-titulo" id="passo-salgados-titulo">Salgados</h3>
+        <p class="passo-desc">Bolinho de bacalhau crocante por fora, macio por dentro.</p>
+        <a class="botao botao--nata" href="https://wa.me/[WHATSAPP]?text=Ol%C3%A1!%20Quero%20pedir%20bolinho%20de%20bacalhau." target="_blank" rel="noopener">
+          <svg class="botao-icone" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg>
+          Pedir pelo WhatsApp
+        </a>
+      </div>
+    </article>
+
+    <article class="passo passo--vinhos" id="passo-vinhos" aria-labelledby="passo-vinhos-titulo" data-passo>
+      <p class="passo-palavra" aria-hidden="true" data-palavra>VINHO</p>
+      <div class="passo-produto">
+        <img src="assets/ilustra/vinho.svg" width="400" height="800" loading="lazy" decoding="async"
+             alt="Ilustração de garrafa de vinho tinto português com rótulo de caravela e uma taça servida" data-produto>
+        <span class="passo-cartao passo-cartao--a" aria-hidden="true" data-passo-cartao><img src="assets/ilustra/taca.svg" width="300" height="500" loading="lazy" decoding="async" alt=""></span>
+        <span class="passo-cartao passo-cartao--b passo-cartao--azulejo" aria-hidden="true" data-passo-cartao></span>
+      </div>
+      <div class="passo-texto" data-passo-texto>
+        <h3 class="passo-titulo" id="passo-vinhos-titulo">Vinhos portugueses</h3>
+        <p class="passo-desc">Vinhos portugueses selecionados para a mesa.</p>
+        <a class="botao botao--nata" href="https://wa.me/[WHATSAPP]?text=Ol%C3%A1!%20Quero%20conhecer%20os%20vinhos%20portugueses." target="_blank" rel="noopener">
+          <svg class="botao-icone" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg>
+          Pedir pelo WhatsApp
+        </a>
+      </div>
+    </article>
+
+    <article class="passo passo--azeites" id="passo-azeites" aria-labelledby="passo-azeites-titulo" data-passo>
+      <p class="passo-palavra" aria-hidden="true" data-palavra>AZEITE</p>
+      <div class="passo-produto">
+        <img src="assets/ilustra/azeite.svg" width="400" height="800" loading="lazy" decoding="async"
+             alt="Ilustração de garrafa de azeite português dourado com ramo de oliveira no rótulo" data-produto>
+        <span class="passo-cartao passo-cartao--a passo-cartao--azulejo" aria-hidden="true" data-passo-cartao></span>
+        <span class="passo-cartao passo-cartao--b passo-cartao--bilhete" aria-hidden="true" data-passo-cartao>do lagar</span>
+      </div>
+      <div class="passo-texto" data-passo-texto>
+        <h3 class="passo-titulo" id="passo-azeites-titulo">Azeites portugueses</h3>
+        <p class="passo-desc">Azeite português, do lagar para o seu pão.</p>
+        <a class="botao botao--nata" href="https://wa.me/[WHATSAPP]?text=Ol%C3%A1!%20Quero%20conhecer%20os%20azeites%20portugueses." target="_blank" rel="noopener">
+          <svg class="botao-icone" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg>
+          Pedir pelo WhatsApp
+        </a>
+      </div>
+    </article>
+
+    <!-- Miniaturas: só aparecem no modo fixado (desktop com movimento) -->
+    <nav class="vitrine-miniaturas" aria-label="Linhas de produto" data-miniaturas>
+      <ul>
+        <li><a class="miniatura" href="#passo-doces" data-ir="0" aria-current="step"><img src="assets/ilustra/pastel-mordido.svg" width="400" height="300" loading="lazy" decoding="async" alt=""><span class="sr-only">Doces</span></a></li>
+        <li><a class="miniatura" href="#passo-salgados" data-ir="1"><img src="assets/ilustra/bacalhau.svg" width="800" height="600" loading="lazy" decoding="async" alt=""><span class="sr-only">Salgados</span></a></li>
+        <li><a class="miniatura" href="#passo-vinhos" data-ir="2"><img src="assets/ilustra/vinho.svg" width="400" height="800" loading="lazy" decoding="async" alt=""><span class="sr-only">Vinhos portugueses</span></a></li>
+        <li><a class="miniatura" href="#passo-azeites" data-ir="3"><img src="assets/ilustra/azeite.svg" width="400" height="800" loading="lazy" decoding="async" alt=""><span class="sr-only">Azeites portugueses</span></a></li>
+      </ul>
+    </nav>
+
+    <!-- Selo com texto girando -->
+    <a class="selo-giro" href="https://wa.me/[WHATSAPP]?text=Ol%C3%A1!%20Quero%20fazer%20um%20pedido." target="_blank" rel="noopener" aria-label="Pedir agora pelo WhatsApp">
+      <svg viewBox="0 0 200 200" aria-hidden="true" focusable="false">
+        <defs>
+          <path id="selo-circulo" d="M100 100m-74 0a74 74 0 1 1 148 0a74 74 0 1 1-148 0"/>
+        </defs>
+        <circle class="selo-giro-fundo" cx="100" cy="100" r="98"/>
+        <g class="selo-giro-texto" data-selo-giro>
+          <text><textPath href="#selo-circulo" textLength="462" lengthAdjust="spacing">pedir agora · pedir agora · pedir agora ·</textPath></text>
+        </g>
+        <svg class="selo-giro-icone" x="72" y="72" width="56" height="56" viewBox="0 0 24 24"><use href="#i-whatsapp"/></svg>
+      </svg>
+    </a>
+  </div>
+</section>
+
+<!-- ============================== 4. FAIXA GIGANTE (decorativa) ============================== -->
+<div class="faixa-gigante" aria-hidden="true" data-faixa>
+  <div class="faixa-linha" data-faixa-linha="1">
+    <div class="faixa-trilho">
+      <span class="faixa-palavra">do forno</span>
+      <span class="faixa-pilula faixa-pilula--doces"><img src="assets/ilustra/pastel-nata.svg" width="400" height="300" loading="lazy" decoding="async" alt=""></span>
+      <span class="faixa-palavra">do mar</span>
+      <span class="faixa-pilula faixa-pilula--salgados"><img src="assets/ilustra/bacalhau.svg" width="800" height="600" loading="lazy" decoding="async" alt=""></span>
+      <span class="faixa-palavra">da adega</span>
+      <span class="faixa-pilula faixa-pilula--vinhos"><img src="assets/ilustra/taca.svg" width="300" height="500" loading="lazy" decoding="async" alt=""></span>
+      <span class="faixa-palavra">do lagar</span>
+      <span class="faixa-pilula faixa-pilula--azeites"><img src="assets/ilustra/azeite.svg" width="400" height="800" loading="lazy" decoding="async" alt=""></span>
+      <span class="faixa-palavra">do forno</span>
+      <span class="faixa-pilula faixa-pilula--salgados"><img src="assets/ilustra/bacalhau.svg" width="800" height="600" loading="lazy" decoding="async" alt=""></span>
+      <span class="faixa-palavra">do mar</span>
+    </div>
+  </div>
+  <div class="faixa-linha faixa-linha--inversa" data-faixa-linha="-1">
+    <div class="faixa-trilho">
+      <span class="faixa-palavra">do lagar</span>
+      <span class="faixa-pilula faixa-pilula--azulejo"></span>
+      <span class="faixa-palavra">da adega</span>
+      <span class="faixa-pilula faixa-pilula--azeites"><img src="assets/ilustra/azeite.svg" width="400" height="800" loading="lazy" decoding="async" alt=""></span>
+      <span class="faixa-palavra">do mar</span>
+      <span class="faixa-pilula faixa-pilula--vinhos"><img src="assets/ilustra/taca.svg" width="300" height="500" loading="lazy" decoding="async" alt=""></span>
+      <span class="faixa-palavra">do forno</span>
+      <span class="faixa-pilula faixa-pilula--azulejo"></span>
+      <span class="faixa-palavra">do lagar</span>
+      <span class="faixa-pilula faixa-pilula--salgados"><img src="assets/ilustra/bacalhau.svg" width="800" height="600" loading="lazy" decoding="async" alt=""></span>
+      <span class="faixa-palavra">da adega</span>
+    </div>
+  </div>
+</div>
+
+<!-- ============================== 5. ORIGEM / TRAVESSIA ============================== -->
+<section class="origem secao tema-escuro" id="origem" aria-labelledby="origem-titulo">
+  <svg class="onda onda--cobalto" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+    <path d="M0 48c120-24 300-40 480 0s360 56 540 24 300-48 420-24v72H0Z"/>
+  </svg>
+
+  <div class="container origem-grade">
+    <div class="origem-cabeca">
+      <h2 class="titulo-secao titulo-secao--nata" id="origem-titulo">Uma receita que atravessou o oceano.</h2>
+      <p class="lead lead--escuro">Antes de ser português, ele precisou do Brasil. Esta é a viagem.</p>
+    </div>
+
+    <ol class="marcos" data-marcos>
+      <li class="marco" data-marco>
+        <span class="marco-ponto" aria-hidden="true"></span>
+        <h3 class="marco-titulo"><span class="marco-ano">Séc. XVI</span> <span class="marco-lugar">O açúcar do Brasil</span></h3>
+        <p class="marco-texto">Depois de 1500, o açúcar da cana brasileira toma o lugar do mel nas receitas de Portugal.</p>
+      </li>
+      <li class="marco" data-marco>
+        <span class="marco-ponto" aria-hidden="true"></span>
+        <h3 class="marco-titulo"><span class="marco-ano">Séc. XVIII</span> <span class="marco-lugar">As gemas dos conventos</span></h3>
+        <p class="marco-texto">Os conventos usavam as claras para engomar roupas e fazer hóstias. Das gemas que sobravam, com açúcar, nasceram os doces conventuais.</p>
+      </li>
+      <li class="marco" data-marco>
+        <span class="marco-ponto" aria-hidden="true"></span>
+        <h3 class="marco-titulo"><time class="marco-ano" datetime="1837">1837</time> <span class="marco-lugar">O pastel nasce em Lisboa</span></h3>
+        <p class="marco-texto">Com os conventos fechados, a receita do Mosteiro dos Jerónimos vai parar numa refinaria de açúcar, nas mãos de um empresário vindo do Brasil.</p>
+      </li>
+      <li class="marco" data-marco>
+        <span class="marco-ponto" aria-hidden="true"></span>
+        <h3 class="marco-titulo"><span class="marco-ano">Hoje</span> <span class="marco-lugar">De volta ao Brasil, em Maringá</span></h3>
+        <p class="marco-texto">A Sabores do Atlântico traz o pastel de nata de volta à terra do açúcar.</p>
+      </li>
+    </ol>
+  </div>
+
+  <div class="container equacao-painel" data-equacao>
+    <div class="equacao-figuras">
+      <img class="equacao-fig equacao-fig--cana" src="assets/ilustra/cana.svg" width="300" height="300" loading="lazy" decoding="async"
+           alt="Ilustração de cana-de-açúcar com cubos de açúcar" data-equacao-cana>
+      <span class="equacao-mais" aria-hidden="true" data-equacao-mais>+</span>
+      <img class="equacao-fig equacao-fig--gemas" src="assets/ilustra/gemas.svg" width="300" height="300" loading="lazy" decoding="async"
+           alt="Ilustração de uma tigela com gemas de ovo" data-equacao-gemas>
+    </div>
+    <p class="equacao">Açúcar do Brasil + gemas de Portugal = pastel de nata.</p>
+    <p class="equacao-apoio">Cada pastel nosso atravessa esse oceano.</p>
+  </div>
+</section>
+
+<!-- ============================== 6. ONDE COMPRAR (compacto) ============================== -->
+<section class="onde secao" id="onde-comprar" aria-labelledby="onde-titulo">
+  <svg class="onda onda--profunda" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+    <path d="M0 64C180 16 360 16 540 56s360 48 540 8 270-32 360-16v72H0Z"/>
+  </svg>
+  <div class="container onde-caixa">
+    <div class="onde-texto">
+      <h2 class="titulo-secao" id="onde-titulo">Bateu a vontade? A gente te diz onde.</h2>
+      <p class="texto">Nosso pastel de nata está em padarias, cafés e empórios parceiros, em Maringá e região. Procure o selo de Revendedor Oficial na vitrine.</p>
+      <!-- TODO cliente: lista de pontos de venda. Quando houver, renderizar assim e remover o parágrafo de estado vazio:
+      <ul class="pontos">
+        <li class="ponto"><span class="ponto-nome">[NOME]</span> <span class="ponto-local">[BAIRRO], [CIDADE]</span></li>
+      </ul>
+      -->
+      <p class="onde-vazio">Estamos chegando a novos pontos. Fale com a gente e descubra o mais perto de você.</p>
+    </div>
+    <div class="onde-acoes">
+      <!-- TODO cliente: número do WhatsApp (formato 55DDDNUMERO) -->
+      <a class="botao botao--primario" href="https://wa.me/[WHATSAPP]?text=Ol%C3%A1!%20Quero%20pedir%20pastel%20de%20nata." target="_blank" rel="noopener">
+        <svg class="botao-icone" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg>
+        Pedir pelo WhatsApp
+      </a>
+      <!-- TODO cliente: URL do Instagram -->
+      <a class="link-icone" href="[INSTAGRAM]" target="_blank" rel="noopener">
+        <svg width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-instagram"/></svg>
+        Ver no Instagram
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 7. PARA REVENDER ============================== -->
+<section class="revenda secao tema-escuro" id="revendedor" aria-labelledby="revenda-titulo">
+  <svg class="onda onda--cobalto" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+    <path d="M0 48c120-24 300-40 480 0s360 56 540 24 300-48 420-24v72H0Z"/>
+  </svg>
+
+  <div class="container revenda-grade">
+    <div class="revenda-info">
+      <h2 class="titulo-secao titulo-secao--nata" id="revenda-titulo">Portugal, na medida certa.</h2>
+      <p class="lead lead--escuro">Padaria, café ou empório? Você vende. A gente entrega tudo pronto: o pastel de nata, a embalagem, o expositor e a divulgação.</p>
+
+      <h3 class="kit-titulo">O que vem no kit do revendedor</h3>
+      <ul class="kit-lista" data-kit>
+        <li class="kit-item" data-kit-item>
+          <svg class="icone kit-icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" d="M4 21V7l8-4 8 4v14"/><path pathLength="1" d="M4 13h16M4 21h16M8 13v8M16 13v8"/></g></svg>
+          <p><strong>Expositor de balcão</strong> Azul cobalto, com padrão de caravelas e o selo da marca.</p>
+        </li>
+        <li class="kit-item" data-kit-item>
+          <svg class="icone kit-icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" d="M3 8l9-4 9 4v9l-9 4-9-4Z"/><path pathLength="1" d="M3 8l9 4 9-4M12 12v9"/></g></svg>
+          <p><strong>Embalagens padronizadas</strong> Caixinha para 6, sacola e lacre.</p>
+        </li>
+        <li class="kit-item" data-kit-item>
+          <svg class="icone kit-icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" d="M15 3H6a3 3 0 0 0-3 3v12a3 3 0 0 0 3 3h12a3 3 0 0 0 3-3V9Z"/><path pathLength="1" d="M15 3v3a3 3 0 0 0 3 3h3M8 13l2.5 2.5L16 10"/></g></svg>
+          <p><strong>Adesivo de vitrine</strong> Revendedor Oficial: o cliente reconhece de longe.</p>
+        </li>
+        <li class="kit-item" data-kit-item>
+          <svg class="icone kit-icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect pathLength="1" x="3" y="3" width="18" height="18" rx="3"/><path pathLength="1" d="m3 16 5-5 4 4 3-3 6 6"/><circle pathLength="1" cx="15.5" cy="8" r="1.5"/></g></svg>
+          <p><strong>Artes prontas para o Instagram</strong> Com espaço para o seu endereço.</p>
+        </li>
+        <li class="kit-item" data-kit-item>
+          <svg class="icone kit-icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" d="M4 19.5V5a2 2 0 0 1 2-2h14v15H6a2 2 0 0 0-2 2 2 2 0 0 0 2 2h14"/><path pathLength="1" d="M9 8h7M9 11.5h5"/></g></svg>
+          <p><strong>Manual de uso da logo</strong> Para usar a marca do jeito certo.</p>
+        </li>
+      </ul>
+
+      <figure class="selo" data-selo>
+        <span class="selo-anel" aria-hidden="true" data-selo-anel></span>
+        <img class="selo-img" src="assets/brand/selo.webp" width="1106" height="1106" loading="lazy" decoding="async"
+             alt="Selo Sabores do Atlântico" data-selo-img>
+        <figcaption class="selo-legenda">Revendedor Oficial</figcaption>
+      </figure>
+    </div>
+
+    <div class="form-painel tema-claro">
+      <h3 class="form-titulo">Conte sobre o seu negócio</h3>
+      <p class="form-apoio">A gente responde pelo WhatsApp com as condições para a sua região.</p>
+      <!-- TODO cliente: endpoint do formulário (Formspree, Netlify Forms, etc.) -->
+      <form class="form" action="[FORM_ENDPOINT]" method="post" novalidate data-form>
+        <div class="campo">
+          <label class="campo-rotulo" for="f-nome">Seu nome</label>
+          <input class="campo-input" id="f-nome" name="nome" type="text" autocomplete="name" required aria-describedby="f-nome-erro">
+          <p class="campo-erro" id="f-nome-erro" data-erro-para="f-nome"></p>
+        </div>
+        <div class="campo">
+          <label class="campo-rotulo" for="f-estab">Nome do estabelecimento</label>
+          <input class="campo-input" id="f-estab" name="estabelecimento" type="text" autocomplete="organization" required aria-describedby="f-estab-erro">
+          <p class="campo-erro" id="f-estab-erro" data-erro-para="f-estab"></p>
+        </div>
+        <div class="campo">
+          <label class="campo-rotulo" for="f-cidade">Cidade</label>
+          <input class="campo-input" id="f-cidade" name="cidade" type="text" autocomplete="address-level2" required aria-describedby="f-cidade-erro">
+          <p class="campo-erro" id="f-cidade-erro" data-erro-para="f-cidade"></p>
+        </div>
+        <div class="campo">
+          <label class="campo-rotulo" for="f-whats">WhatsApp</label>
+          <input class="campo-input" id="f-whats" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" placeholder="(44) 90000-0000" required aria-describedby="f-whats-erro">
+          <p class="campo-erro" id="f-whats-erro" data-erro-para="f-whats"></p>
+        </div>
+        <button class="botao botao--primario botao--largo" type="submit" data-form-botao>Quero revender</button>
+        <p class="form-status" role="status" aria-live="polite" data-form-status></p>
+      </form>
+      <p class="form-ou">
+        Prefere conversar agora?
+        <!-- TODO cliente: número do WhatsApp -->
+        <a class="link-icone link-icone--tinta" href="https://wa.me/[WHATSAPP]?text=Ol%C3%A1!%20Quero%20revender%20os%20produtos%20da%20Sabores%20do%20Atl%C3%A2ntico." target="_blank" rel="noopener">
+          <svg width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg>
+          Chamar no WhatsApp
+        </a>
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 8. FAQ ============================== -->
+<section class="faq secao" id="faq" aria-labelledby="faq-titulo">
+  <svg class="onda onda--nata" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+    <path d="M0 64C180 16 360 16 540 56s360 48 540 8 270-32 360-16v72H0Z"/>
+  </svg>
+  <div class="container faq-grade">
+    <h2 class="titulo-secao" id="faq-titulo">Perguntas de quem já está com água na boca</h2>
+    <div class="faq-lista">
+      <details class="faq-item">
+        <summary class="faq-pergunta"><h3>O que é pastel de nata?</h3><svg class="faq-seta" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-seta-baixo"/></svg></summary>
+        <p class="faq-resposta">É um doce português feito com massa folhada bem fina e recheio de creme de ovos, à base de gemas, açúcar e leite. Vai ao forno muito quente até a massa ficar crocante e o topo ganhar manchinhas caramelizadas. Nasceu da tradição dos doces conventuais de Portugal e costuma ser servido com canela por cima.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-pergunta"><h3>Qual a diferença entre pastel de nata e outras tortinhas de creme?</h3><svg class="faq-seta" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-seta-baixo"/></svg></summary>
+        <p class="faq-resposta">A base é massa folhada, em várias camadas que estalam na mordida, e não massa podre ou de biscoito, como na maioria das tortinhas. O creme leva gemas e é assado em temperatura alta, o que deixa o centro cremoso e o topo queimadinho. É essa combinação de crocante, cremoso e caramelizado que define o pastel de nata.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-pergunta"><h3>Como aquecer o pastel de nata?</h3><svg class="faq-seta" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-seta-baixo"/></svg></summary>
+        <p class="faq-resposta">O ideal é o forno convencional ou a airfryer, pré-aquecidos a cerca de 180 °C, por poucos minutos, só até a massa voltar a ficar crocante. Evite o micro-ondas: ele amolece o folhado. Sirva morno, com canela ou açúcar de confeiteiro a gosto.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-pergunta"><h3>Como conservar o pastel de nata?</h3><svg class="faq-seta" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-seta-baixo"/></svg></summary>
+        <p class="faq-resposta">O pastel de nata é mais gostoso no dia em que é feito. Se sobrar, guarde em pote fechado na geladeira e aqueça antes de servir para recuperar a crocância. Respeite sempre a validade e as instruções indicadas na embalagem.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-pergunta"><h3>Onde comprar o pastel de nata da Sabores do Atlântico em Maringá?</h3><svg class="faq-seta" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-seta-baixo"/></svg></summary>
+        <!-- TODO cliente: [LISTA DE PONTOS DE VENDA] e [WHATSAPP] (manter igual ao JSON-LD) -->
+        <p class="faq-resposta">Você encontra nossos pastéis de nata nos pontos de venda parceiros: [LISTA DE PONTOS DE VENDA]. Também pode falar com a gente pelo WhatsApp [WHATSAPP] para saber o ponto mais perto de você.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-pergunta"><h3>Como faço para revender o pastel de nata na minha padaria, café ou empório?</h3><svg class="faq-seta" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-seta-baixo"/></svg></summary>
+        <!-- TODO cliente: [WHATSAPP] e [CONDIÇÕES COMERCIAIS] (manter igual ao JSON-LD) -->
+        <p class="faq-resposta">É só chamar a gente no WhatsApp [WHATSAPP]. O revendedor recebe o pastel de nata, embalagens padronizadas (caixinha de 6, sacola e lacre), expositor de balcão, adesivo de vitrine "Revendedor Oficial" e artes prontas para o Instagram. Condições comerciais e pedido mínimo: [CONDIÇÕES COMERCIAIS].</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================== 9. RODAPÉ GRANDE ============================== -->
+<footer class="rodape tema-escuro" data-rodape>
+  <svg class="onda onda--cobalto" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+    <path d="M0 48c120-24 300-40 480 0s360 56 540 24 300-48 420-24v72H0Z"/>
+  </svg>
+
+  <div class="container rodape-palco">
+    <p class="rodape-gigante" data-rodape-gigante>
+      <span class="linha"><span class="linha-in" data-rodape-linha>De Portugal</span></span>
+      <span class="linha"><span class="linha-in" data-rodape-linha>para o Brasil.</span></span>
+    </p>
+    <div class="rodape-pilha" aria-hidden="true" data-pilha>
+      <img class="pilha-item pilha-item--vinho" src="assets/ilustra/vinho.svg" width="400" height="800" loading="lazy" decoding="async" alt="" data-pilha-item>
+      <img class="pilha-item pilha-item--azeite" src="assets/ilustra/azeite.svg" width="400" height="800" loading="lazy" decoding="async" alt="" data-pilha-item>
+      <img class="pilha-item pilha-item--bacalhau" src="assets/ilustra/bacalhau.svg" width="800" height="600" loading="lazy" decoding="async" alt="" data-pilha-item>
+      <img class="pilha-item pilha-item--pastel" src="assets/ilustra/pastel-nata.svg" width="400" height="300" loading="lazy" decoding="async" alt="" data-pilha-item>
+    </div>
+  </div>
+
+  <div class="container rodape-base">
+    <div class="rodape-marca">
+      <img class="rodape-selo" src="assets/brand/selo.webp" width="1106" height="1106" loading="lazy" decoding="async" alt="Selo Sabores do Atlântico">
+      <ul class="sociais">
+        <!-- TODO cliente: URL do Instagram, número do WhatsApp e e-mail -->
+        <li><a class="social" href="[INSTAGRAM]" target="_blank" rel="noopener" aria-label="Instagram da Sabores do Atlântico"><svg width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-instagram"/></svg></a></li>
+        <li><a class="social" href="https://wa.me/[WHATSAPP]" target="_blank" rel="noopener" aria-label="WhatsApp da Sabores do Atlântico"><svg width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg></a></li>
+        <li><a class="social" href="mailto:[EMAIL]" aria-label="E-mail da Sabores do Atlântico"><svg width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-email"/></svg></a></li>
+      </ul>
+    </div>
+
+    <div class="rodape-colunas">
+      <nav class="rodape-col" aria-labelledby="rodape-nav">
+        <h2 class="rodape-titulo" id="rodape-nav">Navegue</h2>
+        <ul>
+          <li><a href="#produtos">Produtos</a></li>
+          <li><a href="#origem">A história</a></li>
+          <li><a href="#onde-comprar">Onde comprar</a></li>
+          <li><a href="#revendedor">Quero revender</a></li>
+          <li><a href="#faq">Perguntas frequentes</a></li>
+        </ul>
+      </nav>
+      <div class="rodape-col">
+        <h2 class="rodape-titulo">Fale com a gente</h2>
+        <ul>
+          <li><a href="https://wa.me/[WHATSAPP]" target="_blank" rel="noopener">Chamar no WhatsApp</a></li>
+          <li><a href="mailto:[EMAIL]">[EMAIL]</a></li>
+          <li><a href="[INSTAGRAM]" target="_blank" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div class="rodape-col">
+        <h2 class="rodape-titulo">Onde estamos</h2>
+        <!-- TODO cliente: endereço, CEP e telefone (iguais ao Google Business Profile e ao JSON-LD) -->
+        <address class="rodape-endereco">
+          Sabores do Atlântico<br>
+          [ENDEREÇO], [CEP]<br>
+          Maringá-PR<br>
+          [TELEFONE]
+        </address>
+      </div>
+    </div>
+
+    <div class="rodape-legal">
+      <p>© 2026 Sabores do Atlântico. CNPJ [CNPJ]</p>
+      <a class="credito" href="https://ebstech.net" target="_blank" rel="noopener">
+        <svg class="credito-icone" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>
+        Desenvolvido por EBS Tecnologia
+      </a>
+    </div>
+  </div>
+</footer>
+
+<!-- Barra fixa de CTAs (mobile) -->
+<div class="barra-ctas tema-escuro" data-barra>
+  <a class="botao botao--contorno-nata" href="#onde-comprar">Onde comprar</a>
+  <a class="botao botao--primario" href="#revendedor">Quero revender</a>
+</div>
+
+</body>
+</html>

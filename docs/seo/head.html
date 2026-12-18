@@ -1,0 +1,196 @@
+<!--
+  Bloco de SEO para o <head> da landing Sabores do Atlântico.
+  - Colar dentro de <head>, depois de <meta charset="utf-8">.
+  - A tag de abertura do documento deve ser: <html lang="pt-BR">
+  - Caminhos /assets/... assumem que src/ é a raiz publicada do site.
+  - Substituir [DOMINIO] (sem https://), [ENDEREÇO], [CEP], [TELEFONE], [INSTAGRAM], [WHATSAPP],
+    [LISTA DE PONTOS DE VENDA], [CONDIÇÕES COMERCIAIS]. Lista completa em docs/seo/keywords.md, seção 6.
+  - PENDENTE: /assets/brand/og-image.jpg ainda não existe. Criar em 1200×630 (JPG, < 300 KB).
+  - O texto da FAQ no HTML visível deve ser idêntico ao do FAQPage abaixo.
+-->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pastel de Nata em Maringá | Sabores do Atlântico</title>
+<meta name="description" content="Pastel de nata artesanal em Maringá: massa folhada crocante e creme dourado, quentinho do forno. Descubra onde comprar ou seja revendedor oficial da marca.">
+<link rel="canonical" href="https://[DOMINIO]/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#1E3F8F">
+
+<!-- Favicons -->
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/brand/favicon-180.png">
+
+<!-- Google Fonts (DynaPuff + Montserrat) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Sabores do Atlântico">
+<meta property="og:url" content="https://[DOMINIO]/">
+<meta property="og:title" content="Pastel de nata de verdade, aqui em Maringá | Sabores do Atlântico">
+<meta property="og:description" content="Massa folhada que estala, creme que derrete e o topo caramelizado no ponto. Portugal e Brasil no mesmo sabor. Prove ou seja revendedor oficial.">
+<meta property="og:image" content="https://[DOMINIO]/assets/brand/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="Pastel de nata partido ao meio com o creme escorrendo, ao lado do selo Sabores do Atlântico">
+
+<!-- Twitter / X Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pastel de nata de verdade, aqui em Maringá | Sabores do Atlântico">
+<meta name="twitter:description" content="Massa folhada que estala, creme que derrete e o topo caramelizado no ponto. Portugal e Brasil no mesmo sabor.">
+<meta name="twitter:image" content="https://[DOMINIO]/assets/brand/og-image.jpg">
+<meta name="twitter:image:alt" content="Pastel de nata partido ao meio com o creme escorrendo, ao lado do selo Sabores do Atlântico">
+
+<!--
+  JSON-LD
+  Tipo local escolhido: Bakery (schema.org: LocalBusiness > FoodEstablishment > Bakery).
+  Justificativa: a empresa PRODUZ pastel de nata e doces de forno; Bakery é o subtipo mais específico
+  que descreve essa atividade e é o que o Google usa para "padaria/confeitaria" no painel local.
+  FoodEstablishment seria genérico demais; Restaurant/CafeOrCoffeeShop seriam falsos (não há serviço de mesa
+  informado). Se o cliente NÃO tiver ponto aberto ao público, manter Bakery mas o endereço serve apenas
+  como sede (no Google Business Profile, marcar "área de atendimento" e ocultar o endereço).
+  Campos não incluídos por falta de dados reais: openingHoursSpecification, geo, priceRange, aggregateRating.
+-->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://[DOMINIO]/#organization",
+      "name": "Sabores do Atlântico",
+      "url": "https://[DOMINIO]/",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://[DOMINIO]/#logo",
+        "url": "https://[DOMINIO]/assets/brand/selo-512.png",
+        "width": 512,
+        "height": 512,
+        "caption": "Selo Sabores do Atlântico"
+      },
+      "image": { "@id": "https://[DOMINIO]/#logo" },
+      "slogan": "Portugal e Brasil no mesmo sabor.",
+      "description": "Produção e distribuição de pastel de nata e produtos portugueses (doces, salgados, vinhos e azeites) em Maringá-PR, para consumidores e revendedores.",
+      "areaServed": { "@type": "Country", "name": "Brasil" },
+      "sameAs": [
+        "[INSTAGRAM]"
+      ]
+    },
+    {
+      "@type": "Bakery",
+      "@id": "https://[DOMINIO]/#bakery",
+      "name": "Sabores do Atlântico",
+      "url": "https://[DOMINIO]/",
+      "image": [
+        "https://[DOMINIO]/assets/brand/og-image.jpg",
+        "https://[DOMINIO]/assets/img/nata-inteira.webp",
+        "https://[DOMINIO]/assets/img/nata-trio.webp"
+      ],
+      "logo": { "@id": "https://[DOMINIO]/#logo" },
+      "description": "Pastel de nata artesanal, com massa folhada crocante e creme de ovos, além de bolinho de bacalhau, vinhos e azeites portugueses. Portugal e Brasil no mesmo sabor.",
+      "slogan": "Portugal e Brasil no mesmo sabor.",
+      "servesCuisine": ["Portuguesa", "Doces portugueses"],
+      "telephone": "[TELEFONE]",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "[ENDEREÇO]",
+        "addressLocality": "Maringá",
+        "addressRegion": "PR",
+        "postalCode": "[CEP]",
+        "addressCountry": "BR"
+      },
+      "areaServed": [
+        { "@type": "City", "name": "Maringá" },
+        { "@type": "Country", "name": "Brasil" }
+      ],
+      "parentOrganization": { "@id": "https://[DOMINIO]/#organization" },
+      "sameAs": [
+        "[INSTAGRAM]"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://[DOMINIO]/#website",
+      "url": "https://[DOMINIO]/",
+      "name": "Sabores do Atlântico",
+      "inLanguage": "pt-BR",
+      "publisher": { "@id": "https://[DOMINIO]/#organization" }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://[DOMINIO]/#webpage",
+      "url": "https://[DOMINIO]/",
+      "name": "Pastel de Nata em Maringá | Sabores do Atlântico",
+      "description": "Pastel de nata artesanal em Maringá: massa folhada crocante e creme dourado, quentinho do forno. Descubra onde comprar ou seja revendedor oficial da marca.",
+      "inLanguage": "pt-BR",
+      "isPartOf": { "@id": "https://[DOMINIO]/#website" },
+      "about": { "@id": "https://[DOMINIO]/#bakery" },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://[DOMINIO]/assets/brand/og-image.jpg",
+        "width": 1200,
+        "height": 630
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://[DOMINIO]/#faq",
+      "url": "https://[DOMINIO]/#faq",
+      "inLanguage": "pt-BR",
+      "isPartOf": { "@id": "https://[DOMINIO]/#webpage" },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "O que é pastel de nata?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "É um doce português feito com massa folhada bem fina e recheio de creme de ovos, à base de gemas, açúcar e leite. Vai ao forno muito quente até a massa ficar crocante e o topo ganhar manchinhas caramelizadas. Nasceu da tradição dos doces conventuais de Portugal e costuma ser servido com canela por cima."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual a diferença entre pastel de nata e outras tortinhas de creme?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A base é massa folhada, em várias camadas que estalam na mordida, e não massa podre ou de biscoito, como na maioria das tortinhas. O creme leva gemas e é assado em temperatura alta, o que deixa o centro cremoso e o topo queimadinho. É essa combinação de crocante, cremoso e caramelizado que define o pastel de nata."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como aquecer o pastel de nata?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O ideal é o forno convencional ou a airfryer, pré-aquecidos a cerca de 180 °C, por poucos minutos, só até a massa voltar a ficar crocante. Evite o micro-ondas: ele amolece o folhado. Sirva morno, com canela ou açúcar de confeiteiro a gosto."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como conservar o pastel de nata?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O pastel de nata é mais gostoso no dia em que é feito. Se sobrar, guarde em pote fechado na geladeira e aqueça antes de servir para recuperar a crocância. Respeite sempre a validade e as instruções indicadas na embalagem."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Onde comprar o pastel de nata da Sabores do Atlântico em Maringá?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Você encontra nossos pastéis de nata nos pontos de venda parceiros: [LISTA DE PONTOS DE VENDA]. Também pode falar com a gente pelo WhatsApp [WHATSAPP] para saber o ponto mais perto de você."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como faço para revender o pastel de nata na minha padaria, café ou empório?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "É só chamar a gente no WhatsApp [WHATSAPP]. O revendedor recebe o pastel de nata, embalagens padronizadas (caixinha de 6, sacola e lacre), expositor de balcão, adesivo de vitrine \"Revendedor Oficial\" e artes prontas para o Instagram. Condições comerciais e pedido mínimo: [CONDIÇÕES COMERCIAIS]."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
