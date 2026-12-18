@@ -10,6 +10,11 @@ cd src && python3 -m http.server 8790
 # abrir http://localhost:8790
 ```
 
+## Site publicado
+https://ebasantos.github.io/sabores-atlantico-website/
+
+Para atualizar depois de commitar na `main`: `./publicar.sh` (envia a pasta `src/` para a branch `gh-pages`).
+
 ## Estrutura
 - `src/` — site publicado (HTML, CSS, JS, assets). A raiz do deploy é `src/`.
 - `docs/brand/` — branding book e brief da marca.
