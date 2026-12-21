@@ -1,10 +1,20 @@
 /* Letreiro: nomes das bebidas em Chillax separados pelos adesivos em traço, correndo sozinhos. Sem fios. */
-.letreiro { position: relative; background: var(--faixa); color: var(--tinta); padding: 4.6vw 0; overflow: clip; }
+/* fundo nata com filetes caramelo: é o único fundo onde o azul, o bordô e o dourado dos nomes leem bem */
+.letreiro {
+  position: relative; background: var(--fundo); color: var(--tinta); padding: 4.6vw 0; overflow: clip;
+  border-block: 6px solid var(--caramelo);
+}
 .letreiro__faixa { display: flex; width: max-content; will-change: transform; }
 .letreiro__grupo {
   display: flex; align-items: center; gap: 2.4vw; padding-right: 2.4vw;
   font: 700 clamp(52px, 7.6vw, 136px)/1 var(--titulo); letter-spacing: -0.03em; white-space: nowrap;
 }
+/* cada linha da casa na sua cor: bacalhau no cobalto, vinho no bordô, azeite no dourado (caramelo) da marca */
+.letreiro__item--pastel { color: var(--tostado); }
+.letreiro__item--bacalhau { color: var(--cobalto); }
+.letreiro__item--vinho { color: var(--bordo); }
+.letreiro__item--azeite { color: var(--caramelo); }
+.letreiro__item--casa { color: var(--tinta-2); }
 .letreiro__grupo img { height: 0.78em; width: auto; flex: none; }
 /* a xícara passa por cima da faixa, vista quase de cima */
 .letreiro__xicara {

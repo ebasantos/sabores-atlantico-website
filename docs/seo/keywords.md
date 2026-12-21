@@ -59,7 +59,7 @@ Tom: anfitrião português, caloroso, simples, orgulhoso da origem. Só **um H1*
 | Seção | Heading | Sugestão de texto | Keywords da seção |
 |---|---|---|---|
 | Hero | **H1** | "Pastel de nata de verdade, aqui em Maringá." | pastel de nata Maringá |
-| | subtítulo (p) | "Massa folhada que estala, creme que derrete e o topo queimadinho no ponto. Portugal e Brasil no mesmo sabor." | pastel de nata artesanal |
+| | subtítulo (p) | "Massa folhada que estala, creme que derrete e o topo queimadinho no ponto. O segredo é ser original." | pastel de nata artesanal |
 | Food porn | H2 | "Repara no estalo da massa." (alternativas: "Crocante por fora, cremoso por dentro." / "Acabou de sair do forno.") | folhado crocante, creme de ovos, topo caramelizado |
 | Origem | H2 | "Uma receita que atravessou o oceano." | história do pastel de nata, doce conventual |
 | | H3 (×4, linha do tempo) | "Séc. XVI · O açúcar do Brasil" · "Séc. XVIII · As gemas dos conventos" · "1837 · O pastel nasce em Lisboa" · "Hoje · De volta à terra do açúcar" | Mosteiro dos Jerónimos, Lisboa |
