@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 800" role="img" aria-labelledby="t-azeite">
+  <title id="t-azeite">Garrafa alta de azeite português dourado com rótulo de ramo de oliveira e três azeitonas</title>
+  <defs>
+    <clipPath id="azeite-garrafa">
+      <path d="M180 92H220V236C220 268 286 282 286 330V748Q286 768 266 768H134Q114 768 114 748V330C114 282 180 268 180 236Z"/>
+    </clipPath>
+    <g id="azeite-azeitona">
+      <ellipse cx="0" cy="0" rx="50" ry="34"/>
+    </g>
+  </defs>
+  <g stroke="#152C6B" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <!-- garrafa -->
+    <path fill="#E6E0BE" d="M180 92H220V236C220 268 286 282 286 330V748Q286 768 266 768H134Q114 768 114 748V330C114 282 180 268 180 236Z"/>
+    <g clip-path="url(#azeite-garrafa)" stroke="none">
+      <path fill="#C9A227" d="M100 206Q200 196 300 206V790H100Z"/>
+      <path fill="#9C8A1E" d="M246 206Q272 208 300 212V790H246Z"/>
+      <path fill="#9C8A1E" d="M100 730Q200 744 300 730V790H100Z"/>
+      <path fill="#E3C552" d="M128 320C132 296 150 284 170 276V720H140Z"/>
+      <path fill="none" stroke="#152C6B" stroke-width="4" d="M100 206Q200 196 300 206"/>
+    </g>
+    <path fill="none" d="M180 92H220V236C220 268 286 282 286 330V748Q286 768 266 768H134Q114 768 114 748V330C114 282 180 268 180 236Z"/>
+    <path fill="none" stroke="#F7EFDD" stroke-width="10" d="M136 360V590"/>
+    <path fill="none" stroke="#F7EFDD" stroke-width="10" d="M136 618V636"/>
+    <path fill="none" stroke="#F7EFDD" stroke-width="8" d="M192 120V200"/>
+    <path fill="none" stroke="#F7EFDD" stroke-width="6" d="M146 300Q160 286 178 280"/>
+    <!-- tampa -->
+    <path fill="#5B6B2A" d="M172 64H228V132Q200 140 172 132Z"/>
+    <path fill="#7C8C3A" stroke="none" d="M178 68H194V130L178 128Z"/>
+    <path fill="none" d="M172 112Q200 120 228 112"/>
+    <rect x="166" y="46" width="68" height="22" rx="10" fill="#7C8C3A"/>
+    <!-- gota -->
+    <path fill="#C9A227" stroke-width="4" d="M222 140Q232 162 232 172A9 9 0 0 1 214 172Q214 160 222 140Z"/>
+    <!-- rotulo -->
+    <rect x="128" y="410" width="144" height="222" rx="16" fill="#F7EFDD"/>
+    <rect x="138" y="420" width="124" height="202" rx="10" fill="none" stroke="#C98A2E" stroke-width="3"/>
+    <path fill="#5B6B2A" stroke="none" d="M138 586H262V612Q262 622 252 622H148Q138 622 138 612Z"/>
+    <!-- ramo de oliveira -->
+    <g stroke-width="4">
+      <path fill="none" d="M164 562Q196 520 238 448"/>
+      <ellipse cx="0" cy="0" rx="20" ry="8" fill="#5B6B2A" transform="translate(172 530) rotate(-25)"/>
+      <ellipse cx="0" cy="0" rx="20" ry="8" fill="#7C8C3A" transform="translate(208 540) rotate(-60)"/>
+      <ellipse cx="0" cy="0" rx="20" ry="8" fill="#7C8C3A" transform="translate(186 494) rotate(-40)"/>
+      <ellipse cx="0" cy="0" rx="20" ry="8" fill="#5B6B2A" transform="translate(222 500) rotate(-80)"/>
+      <ellipse cx="0" cy="0" rx="18" ry="7" fill="#5B6B2A" transform="translate(210 464) rotate(-50)"/>
+      <ellipse cx="0" cy="0" rx="10" ry="13" fill="#2E2A1E" transform="translate(196 556) rotate(-20)"/>
+      <ellipse cx="0" cy="0" rx="9" ry="12" fill="#5B6B2A" transform="translate(244 478) rotate(-20)"/>
+    </g>
+    <!-- azeitonas -->
+    <path fill="#7C8C3A" stroke-width="5" d="M300 704Q336 664 370 680Q346 716 300 704Z"/>
+    <path fill="none" stroke-width="4" d="M300 704Q336 690 370 680"/>
+    <use href="#azeite-azeitona" fill="#2E2A1E" transform="translate(86 736) rotate(-12)"/>
+    <use href="#azeite-azeitona" fill="#5B6B2A" transform="translate(312 736) rotate(14)"/>
+    <use href="#azeite-azeitona" fill="#2E2A1E" transform="translate(200 738) rotate(4)"/>
+    <g fill="#F7EFDD" stroke="none">
+      <ellipse cx="70" cy="722" rx="12" ry="6" transform="rotate(-24 70 722)"/>
+      <ellipse cx="184" cy="722" rx="12" ry="6" transform="rotate(-10 184 722)"/>
+      <ellipse cx="296" cy="722" rx="12" ry="6" transform="rotate(4 296 722)"/>
+    </g>
+    <g fill="#C98A2E" stroke-width="3">
+      <circle cx="134" cy="730" r="4"/>
+      <circle cx="248" cy="736" r="4"/>
+      
+    </g>
+  </g>
+</svg>

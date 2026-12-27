@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-labelledby="t-gemas">
+  <title id="t-gemas">Tigela de cerâmica azul com gemas de ovo</title>
+  <defs>
+    <g id="gemas-gema">
+      <ellipse rx="40" ry="31" fill="#F2A516"/>
+      <path d="M6 30A40 31 0 0 0 38 -10Q32 20 6 30Z" fill="#E08A0E" stroke="none"/>
+      <ellipse cx="-14" cy="-12" rx="12" ry="6" fill="#FFF6D6" stroke="none" transform="rotate(-18 -14 -12)"/>
+      <circle cx="4" cy="-20" r="3" fill="#FFF6D6" stroke="none"/>
+      <ellipse rx="40" ry="31" fill="none"/>
+    </g>
+  </defs>
+  <g stroke="#152C6B" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- interior -->
+    <ellipse cx="150" cy="128" rx="130" ry="34" fill="#C9D4EE"/>
+    <!-- gemas -->
+    <use href="#gemas-gema" transform="translate(94 128)"/>
+    <use href="#gemas-gema" transform="translate(206 126) rotate(8)"/>
+    <use href="#gemas-gema" transform="translate(150 102) rotate(-4)"/>
+    <use href="#gemas-gema" transform="translate(150 140) rotate(3)"/>
+    <!-- corpo -->
+    <path d="M20 128A130 34 0 0 0 280 128C276 214 224 250 150 250C76 250 24 214 20 128Z" fill="#1E3F8F"/>
+        <path d="M232 230C256 212 272 186 278 150Q262 214 232 230Z" fill="#152C6B" stroke="none"/>
+    <!-- faixa de azulejo -->
+    <path d="M30 178Q150 214 270 178" fill="none" stroke="#F7EFDD" stroke-width="6"/>
+    <g fill="#F7EFDD" stroke="none">
+      <circle cx="62" cy="204" r="6"/><circle cx="104" cy="216" r="6"/><circle cx="150" cy="220" r="6"/><circle cx="196" cy="216" r="6"/><circle cx="238" cy="204" r="6"/>
+    </g>
+    <path d="M20 128A130 34 0 0 0 280 128C276 214 224 250 150 250C76 250 24 214 20 128Z" fill="none"/>
+    <path d="M40 148Q42 160 48 170" fill="none" stroke="#F7EFDD" stroke-width="7"/>
+    <!-- pé -->
+    <path d="M104 246L98 276Q98 282 106 282H194Q202 282 202 276L196 246" fill="#152C6B"/>
+    <!-- fio de gema -->
+    <path d="M226 156Q236 156 236 168V184A6 6 0 0 1 224 184V168Q224 160 226 156Z" fill="#F2A516" stroke-width="3.5"/>
+    <!-- brilhos -->
+    <g fill="#C98A2E" stroke-width="3">
+      <path d="M40 40l4 9 9 4-9 4-4 9-4-9-9-4 9-4z"/>
+      <path d="M258 30l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/>
+    </g>
+  </g>
+</svg>

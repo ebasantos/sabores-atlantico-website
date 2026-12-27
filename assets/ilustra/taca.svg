@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 500" role="img" aria-labelledby="t-taca">
+  <title id="t-taca">Taça de vinho tinto</title>
+  <defs>
+    <clipPath id="taca-bojo">
+      <path d="M42 34H258C272 150 236 278 150 284C64 278 28 150 42 34Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#152C6B" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#FFFFFF" fill-opacity=".3" d="M42 34H258C272 150 236 278 150 284C64 278 28 150 42 34Z"/>
+    <g clip-path="url(#taca-bojo)" stroke="none">
+      <rect x="20" y="142" width="260" height="160" fill="#A3173A"/>
+      <path fill="#7A1028" d="M200 142H280V300H140C196 270 214 220 200 142Z"/>
+      <ellipse cx="150" cy="144" rx="120" ry="16" fill="#C4284D"/>
+      
+      <path fill="none" stroke="#152C6B" stroke-width="6" d="M20 142Q150 156 280 142"/>
+    </g>
+    <path fill="none" d="M42 34H258C272 150 236 278 150 284C64 278 28 150 42 34Z"/>
+    <path fill="#F7EFDD" stroke-width="5" d="M141 282H159V430H141Z"/>
+    <path fill="#F7EFDD" d="M62 470Q66 432 150 428Q234 432 238 470Z"/>
+    <path fill="none" stroke="#F7EFDD" stroke-width="10" d="M74 64Q66 116 78 168"/>
+    <circle cx="84" cy="200" r="6" fill="#F7EFDD" stroke="none"/>
+    <path fill="none" stroke="#F7EFDD" stroke-width="7" d="M96 456Q118 446 140 444"/>
+    <path fill="#A3173A" stroke-width="5" d="M248 40Q256 62 256 72A10 10 0 0 1 236 72Q238 60 248 40Z"/>
+  </g>
+</svg>

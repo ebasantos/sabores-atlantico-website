@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 800" role="img" aria-labelledby="t-vinho">
+  <title id="t-vinho">Garrafa de vinho tinto português com rótulo de caravela e uma taça de vinho ao lado</title>
+  <defs>
+    <clipPath id="vinho-garrafa">
+      <path d="M128 70H172V248C172 288 226 298 226 352V748Q226 770 204 770H96Q74 770 74 748V352C74 298 128 288 128 248Z"/>
+    </clipPath>
+    <clipPath id="vinho-bojo">
+      <path d="M244 468H368C376 540 354 604 306 608C258 604 236 540 244 468Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#152C6B" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <!-- garrafa -->
+    <path fill="#3D1420" d="M128 70H172V248C172 288 226 298 226 352V748Q226 770 204 770H96Q74 770 74 748V352C74 298 128 288 128 248Z"/>
+    <g clip-path="url(#vinho-garrafa)" stroke="none">
+      <path fill="#2B0A12" d="M188 300C214 318 226 332 226 356V780H188Z"/>
+      <path fill="#7A1028" opacity=".55" d="M92 360C96 330 116 316 132 306V770H92Z"/>
+      <path fill="none" stroke="#2B0A12" stroke-width="8" d="M90 752Q150 760 210 752"/>
+    </g>
+    <path fill="none" stroke="#F7EFDD" stroke-width="10" d="M96 386V560"/>
+    <path fill="none" stroke="#F7EFDD" stroke-width="10" d="M96 590V606"/>
+    <path fill="none" stroke="#F7EFDD" stroke-width="8" d="M142 168V236"/>
+    <path fill="none" stroke="#F7EFDD" stroke-width="6" opacity=".7" d="M108 320Q118 306 132 298"/>
+    <!-- capsula -->
+    <path fill="#7A1028" d="M124 62H176V154Q150 162 124 154Z"/>
+    <path fill="#A3173A" stroke="none" d="M130 66H146V152L130 150Z"/>
+    <path fill="none" d="M124 132Q150 140 176 132"/>
+    <rect x="118" y="46" width="64" height="22" rx="10" fill="#A3173A"/>
+    <!-- rotulo -->
+    <rect x="88" y="430" width="124" height="200" rx="16" fill="#F7EFDD"/>
+    <rect x="98" y="440" width="104" height="180" rx="10" fill="none" stroke="#C98A2E" stroke-width="3"/>
+    <path fill="#6B1E2E" stroke="none" d="M98 584H202V610Q202 620 192 620H108Q98 620 98 610Z"/>
+    <!-- mini caravela -->
+    <g stroke-width="4">
+      <path fill="#F7EFDD" d="M136 474Q150 470 164 474L166 528Q150 524 134 528Z"/>
+      <path fill="#6B1E2E" stroke="none" d="M147 486h6v10h10v6h-10v12h-6v-12h-10v-6h10z"/>
+      <path fill="none" d="M150 470V460"/>
+      <path fill="#C98A2E" d="M150 460L162 464L150 468Z"/>
+      <path fill="none" d="M170 486L182 532H168Z"/>
+      <path fill="#C98A2E" d="M120 536H184Q178 552 164 554H138Q124 552 120 536Z"/>
+      <path fill="#1E3F8F" d="M114 560Q124 552 134 560Q144 568 154 560Q164 552 174 560Q182 566 188 560V572H114Z"/>
+    </g>
+    <!-- taca -->
+    <path fill="#FFFFFF" fill-opacity=".28" d="M244 468H368C376 540 354 604 306 608C258 604 236 540 244 468Z"/>
+    <g clip-path="url(#vinho-bojo)" stroke="none">
+      <rect x="230" y="530" width="150" height="90" fill="#A3173A"/>
+      <path fill="#7A1028" d="M330 530H380V620H300C326 600 334 570 330 530Z"/>
+      <ellipse cx="306" cy="532" rx="70" ry="10" fill="#C4284D"/>
+      <path fill="none" stroke="#152C6B" stroke-width="6" d="M230 532H380"/>
+    </g>
+    <path fill="none" d="M244 468H368C376 540 354 604 306 608C258 604 236 540 244 468Z"/>
+    <path fill="#F7EFDD" stroke-width="4" d="M300 606H312V740H300Z"/>
+    <path fill="#F7EFDD" d="M250 770Q252 744 306 740Q360 744 362 770Z"/>
+    <path fill="none" stroke="#F7EFDD" stroke-width="8" d="M258 488Q254 520 262 552"/>
+    <circle cx="266" cy="572" r="4" fill="#F7EFDD" stroke="none"/>
+    <!-- gota -->
+    <path fill="#A3173A" stroke-width="4" d="M362 470Q366 486 366 494A7 7 0 0 1 352 494Q352 486 362 470Z"/>
+  </g>
+</svg>
