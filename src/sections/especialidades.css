@@ -1,0 +1,16 @@
+.especialidades { background: var(--fundo); padding: clamp(80px, 10vw, 130px) 0; }
+.especialidades__grade {
+  list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: clamp(56px, 7vw, 96px) clamp(32px, 6vw, 96px);
+  margin-top: clamp(44px, 6vw, 80px);
+}
+.especialidade { display: grid; justify-items: center; text-align: center; gap: 14px; }
+.especialidade__nome { font: 400 clamp(42px, 4.4vw, 60px)/1 var(--script); color: var(--tinta); }
+.especialidade__nome::after {
+  content: '• • • • •'; display: block; margin-top: 10px; font: 400 8px/1 var(--sans); letter-spacing: 0.45em; color: var(--caramelo);
+}
+.especialidade__imagem { width: min(100%, 400px); aspect-ratio: 4 / 5; }
+.especialidade__imagem img { height: 100%; }
+.especialidade p { max-width: 380px; font-size: 15.5px; }
+@media (max-width: 640px) {
+  .especialidades__grade { grid-template-columns: 1fr; }
+}

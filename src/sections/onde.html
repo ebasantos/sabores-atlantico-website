@@ -1,20 +1,28 @@
-<section class="onde tema-bordo" id="onde" aria-labelledby="onde-titulo">
-  <!-- onde comprar: os dados que a casa ainda vai mandar ficam [preencher]; o azulejo cobalto no lugar da foto -->
-  <div class="onde__quadro">
-    <div class="onde__azulejo" aria-hidden="true"></div>
-    <div class="onde__cartao">
-      <h2 class="onde__titulo" id="onde-titulo">Onde comprar.</h2>
-      <div class="onde__dados">
-        <p class="onde__endereco">Nos pontos de venda parceiros em Maringá:<br>[LISTA DE PONTOS DE VENDA]</p>
-        <dl class="onde__horas">
-          <div><dt>Fábrica</dt><dd>[ENDEREÇO]</dd></div>
-          <div><dt>Pedidos</dt><dd>[HORÁRIOS]</dd></div>
-        </dl>
+<section class="onde" id="onde" aria-labelledby="onde-titulo">
+  <!-- onde comprar, no bordô com letra clara. Os dados que a casa ainda vai mandar ficam entre colchetes -->
+  <div class="miolo onde__miolo">
+    <h2 class="titulo titulo--claro" id="onde-titulo" data-surge>
+      <span class="titulo__chapeu">Onde</span>
+      <span class="titulo__script">Comprar</span>
+    </h2>
+    <div class="onde__cartoes">
+      <div class="onde__cartao" data-surge>
+        <h3>Pontos de venda</h3>
+        <p>Nos parceiros em Maringá:<br>[LISTA DE PONTOS DE VENDA]</p>
       </div>
-      <div class="onde__botoes">
-        <a class="botao" href="https://wa.me/[WHATSAPP]?text=Ol%C3%A1!%20Onde%20encontro%20o%20pastel%20de%20nata%3F" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
-        <a class="botao botao--linha" href="https://www.google.com/maps/search/?api=1&amp;query=[ENDERE%C3%87O]" target="_blank" rel="noopener">Como chegar</a>
+      <div class="onde__cartao" data-surge style="--atraso: .1s">
+        <h3>Fábrica</h3>
+        <p>[ENDEREÇO]<br>Maringá · PR</p>
+      </div>
+      <div class="onde__cartao" data-surge style="--atraso: .2s">
+        <h3>Pedidos</h3>
+        <p>[HORÁRIOS]<br>WhatsApp [WHATSAPP]</p>
       </div>
     </div>
+    <div class="onde__botoes" data-surge>
+      <a class="botao botao--claro" href="https://wa.me/[WHATSAPP]?text=Ol%C3%A1!%20Onde%20encontro%20o%20pastel%20de%20nata%3F" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+      <a class="botao botao--vazado-claro" href="https://www.google.com/maps/search/?api=1&amp;query=[ENDERE%C3%87O]" target="_blank" rel="noopener">Como chegar</a>
+    </div>
   </div>
+  <span class="festao festao--pe" style="--festao: var(--papel)" aria-hidden="true"></span>
 </section>

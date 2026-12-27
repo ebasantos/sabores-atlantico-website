@@ -1,0 +1,57 @@
+.historia { background: var(--papel); padding-bottom: clamp(80px, 10vw, 130px); }
+.historia__miolo { display: grid; gap: 28px; padding-top: clamp(70px, 9vw, 110px); }
+
+.historia__linha {
+  position: relative; list-style: none; display: grid; gap: clamp(36px, 5vw, 64px);
+  margin: clamp(30px, 4vw, 56px) auto 0; width: min(100%, 980px);
+}
+/* o fio do meio, pontilhado em caramelo */
+.historia__linha::before {
+  content: ''; position: absolute; top: 10px; bottom: 10px; left: 50%; width: 0;
+  border-left: 1px dashed rgba(201, 138, 46, 0.6);
+}
+.historia__cap {
+  position: relative; display: grid; grid-template-columns: 1fr 1fr; align-items: center; column-gap: clamp(48px, 8vw, 120px);
+  grid-template-areas: 'arte texto';
+}
+.historia__cap:nth-child(even) { grid-template-areas: 'texto arte'; }
+.historia__cap::before { /* a conta no fio */
+  content: ''; position: absolute; left: 50%; top: 50%; width: 11px; height: 11px; translate: -50% -50%;
+  border-radius: 50%; background: var(--caramelo); box-shadow: 0 0 0 5px var(--papel);
+}
+.historia__quando {
+  display: block; margin-bottom: 12px;
+  font: 600 12px/1 var(--sans); letter-spacing: 0.24em; text-transform: uppercase; color: var(--dourado);
+}
+.historia__quando i { font-style: normal; color: var(--caramelo); }
+.historia__arte { grid-area: arte; display: grid; place-items: center; }
+.historia__cap:nth-child(odd) .historia__arte { justify-items: end; }
+.historia__cap:nth-child(even) .historia__arte { justify-items: start; }
+.historia__arte img {
+  width: clamp(150px, 17vw, 220px); height: clamp(150px, 17vw, 220px); object-fit: cover;
+  padding: 6px; border: 1px solid rgba(201, 138, 46, 0.6); border-radius: 50%; background: var(--fundo);
+}
+.historia__texto { grid-area: texto; }
+.historia__cap:nth-child(even) .historia__texto { text-align: right; justify-self: end; }
+.historia__texto h3 { font: 400 clamp(40px, 4.2vw, 58px)/1 var(--script); color: var(--tinta); margin-bottom: 10px; }
+.historia__texto p { max-width: 400px; }
+.historia__cap:nth-child(even) .historia__texto p { margin-left: auto; }
+
+.historia__fecho {
+  margin-top: clamp(30px, 4vw, 50px); text-align: center; color: var(--tinta);
+  font: 600 clamp(13px, 1.2vw, 15px)/1.6 var(--sans); letter-spacing: 0.22em; text-transform: uppercase;
+}
+.historia__fecho span { display: block; font: 400 clamp(44px, 5vw, 70px)/1.1 var(--script); letter-spacing: 0; text-transform: none; color: var(--caramelo); }
+
+@media (max-width: 720px) {
+  .historia__linha::before { left: 8px; }
+  .historia__cap, .historia__cap:nth-child(even) {
+    grid-template-columns: auto 1fr; grid-template-areas: 'arte texto'; column-gap: 20px;
+    padding-left: 34px; align-items: start;
+  }
+  .historia__cap::before { left: 8px; top: 30px; }
+  .historia__cap:nth-child(even) .historia__texto { text-align: left; justify-self: start; }
+  .historia__cap:nth-child(even) .historia__texto p { margin-left: 0; }
+  .historia__arte img { width: 88px; height: 88px; padding: 4px; }
+  .historia__cap .historia__arte { justify-items: start; }
+}

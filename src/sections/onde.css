@@ -1,32 +1,17 @@
-/* Onde comprar: um quadro largo de azulejo cobalto (o padrão desenhado em CSS, parado) com o cartão nata no pé. */
-.onde { background: var(--fundo); padding: clamp(96px, 9vw, 140px) var(--margem) var(--vao); }
-.onde__quadro {
-  position: relative; max-width: 1520px; margin: 0 auto; min-height: min(86svh, 760px);
-  border-radius: var(--raio); overflow: hidden; background: var(--cobalto);
-  display: flex; align-items: flex-end; padding: clamp(14px, 2vw, 28px);
-}
-.onde__azulejo {
-  position: absolute; inset: 0; opacity: 0.9;
-  background:
-    radial-gradient(circle at 50% 50%, #F7EFDD 0 9%, transparent 9.5%),
-    radial-gradient(circle at 50% 0, transparent 0 34%, rgba(247, 239, 221, 0.9) 35% 37%, transparent 38%),
-    radial-gradient(circle at 50% 100%, transparent 0 34%, rgba(247, 239, 221, 0.9) 35% 37%, transparent 38%),
-    radial-gradient(circle at 0 50%, transparent 0 34%, rgba(247, 239, 221, 0.9) 35% 37%, transparent 38%),
-    radial-gradient(circle at 100% 50%, transparent 0 34%, rgba(247, 239, 221, 0.9) 35% 37%, transparent 38%),
-    linear-gradient(var(--cobalto), var(--cobalto));
-  background-size: clamp(90px, 9vw, 150px) clamp(90px, 9vw, 150px);
-}
-.onde__cartao {
-  position: relative; width: min(100%, 760px); background: var(--fundo); color: var(--tinta);
-  border-radius: calc(var(--raio) - 6px); padding: clamp(24px, 3vw, 44px);
-}
-.onde__titulo { font: 700 clamp(40px, 4.4vw, 76px)/1 var(--titulo); letter-spacing: -0.02em; }
-.onde__dados { display: grid; grid-template-columns: 1.2fr 1fr; gap: 28px; margin-top: 26px; font: 500 17px/1.5 var(--sans); }
-.onde__horas { margin: 0; display: grid; gap: 10px; }
-.onde__horas dt { font-weight: 600; opacity: 0.7; font-size: 14px; }
-.onde__horas dd { margin: 0; }
-.onde__botoes { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
-@media (max-aspect-ratio: 3/4) {
-  .onde__quadro { min-height: 0; padding-top: 46vw; }
-  .onde__dados { grid-template-columns: 1fr; gap: 18px; }
+.onde { position: relative; background: var(--bordo); color: #F6E9E4; padding: clamp(80px, 10vw, 130px) 0 clamp(90px, 11vw, 140px); }
+.onde__miolo { display: grid; justify-items: center; gap: clamp(36px, 5vw, 56px); }
+.onde .titulo__chapeu::after { color: #E9C98F; }
+.onde .titulo__script { color: #E9C98F; }
+.onde__cartoes { display: grid; grid-template-columns: repeat(3, 1fr); width: 100%; max-width: 1000px; }
+.onde__cartao { padding: 10px clamp(18px, 3vw, 40px); text-align: center; }
+.onde__cartao + .onde__cartao { border-left: 1px solid rgba(255, 255, 255, 0.22); }
+.onde__cartao h3 { font: 600 12px/1 var(--sans); letter-spacing: 0.24em; text-transform: uppercase; color: #fff; margin-bottom: 14px; }
+.onde__cartao p { font-size: 15.5px; }
+.onde__botoes { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.onde .botao--claro { color: var(--bordo); }
+.onde .botao--vazado-claro:hover { color: var(--bordo); }
+@media (max-width: 760px) {
+  .onde__cartoes { grid-template-columns: 1fr; gap: 0; }
+  .onde__cartao { padding: 22px 0; }
+  .onde__cartao + .onde__cartao { border-left: 0; border-top: 1px solid rgba(255, 255, 255, 0.22); }
 }

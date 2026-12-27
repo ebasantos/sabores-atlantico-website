@@ -1,0 +1,30 @@
+.receita { background: var(--fundo); padding-bottom: clamp(80px, 10vw, 130px); }
+.receita__faixa {
+  position: relative; display: grid; place-items: center; overflow: hidden; isolation: isolate;
+  min-height: clamp(320px, 42vw, 520px); padding: 60px var(--margem);
+}
+.receita__fundo { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; }
+.receita__faixa::after { content: ''; position: absolute; inset: 0; z-index: -1; background: rgba(14, 26, 60, 0.42); }
+
+.receita__miolo {
+  display: grid; grid-template-columns: minmax(260px, 0.8fr) 1.6fr; gap: clamp(40px, 6vw, 90px); align-items: start;
+  margin-top: clamp(64px, 8vw, 110px);
+}
+.receita__video { position: sticky; top: calc(var(--topo-h) + 30px); aspect-ratio: 480 / 854; }
+.receita__video > div { height: 100%; }
+
+.receita__passos { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: clamp(36px, 4vw, 56px) clamp(24px, 3vw, 44px); }
+.receita__passo img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; margin-bottom: 22px; }
+.receita__num {
+  display: block; font: 600 13px/1 var(--sans); letter-spacing: 0.3em; color: var(--caramelo); margin-bottom: 6px;
+}
+.receita__passo h3 { font: 400 clamp(36px, 3.4vw, 46px)/1.05 var(--script); color: var(--tinta); margin-bottom: 8px; }
+.receita__passo p { font-size: 15.5px; }
+
+@media (max-width: 860px) {
+  .receita__miolo { grid-template-columns: 1fr; }
+  .receita__video { position: relative; top: 0; width: min(78%, 320px); margin-inline: auto; }
+}
+@media (max-width: 560px) {
+  .receita__passos { grid-template-columns: 1fr; }
+}

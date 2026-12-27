@@ -1,31 +1,51 @@
-/* topo: logo à esquerda, links e o botão à direita. Some rolando para baixo e volta rolando para cima, já com fundo */
 .topo {
-  position: fixed; top: 0; left: 0; right: 0; z-index: 20;
-  display: flex; align-items: center; gap: 36px;
-  padding: 20px var(--margem);
-  color: var(--tinta);
-  transition: transform 0.55s var(--curva), opacity 0.5s, background-color 0.4s;
+  position: sticky; top: 0; z-index: 50; background: var(--papel);
+  box-shadow: 0 1px 0 var(--linha); transition: box-shadow 0.3s;
 }
-.topo.is-fora { transform: translateY(-110%); }
-.topo.is-fundo { background: var(--fundo); }
-/* a caixa do logo passa 9 px acima e abaixo da letra (o toque pega 44 px no celular), devolvidos pela margem */
-.topo__logo {
-  padding: 9px 6px; margin: -9px auto -9px -6px;
-  font: 700 29px/1 var(--titulo); letter-spacing: -0.02em; text-decoration: none;
-  border-radius: 6px; transition: opacity 0.25s;
+.topo.rolou { box-shadow: 0 6px 24px rgba(21, 44, 107, 0.08); }
+.topo__nav {
+  display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: clamp(20px, 3vw, 48px);
+  height: var(--topo-h); width: min(100% - 2 * var(--margem), 1280px); margin-inline: auto;
 }
-.topo__logo img { height: 44px; width: auto; }
-@media (max-width: 760px) { .topo__logo img { height: 36px; } }
-@media (hover: hover) { .topo__logo:hover { opacity: 0.72; } }
-.topo__links { display: flex; gap: 32px; font: 600 15px/1 var(--sans); }
-.topo__links a { text-decoration: none; border-radius: 4px; opacity: 0.78; transition: opacity 0.25s; }
-@media (hover: hover) { .topo__links a:hover { opacity: 1; } }
-.topo a:focus-visible { outline: 2px solid var(--tinta); outline-offset: 4px; }
-.topo .topo__logo:focus-visible { outline-offset: 0; }
+.topo__lado { display: flex; gap: clamp(18px, 2.4vw, 40px); list-style: none; }
+.topo__lado--esq { justify-content: flex-end; }
+.topo__lado a {
+  position: relative; text-decoration: none; color: var(--tinta);
+  font: 600 12px/1 var(--sans); letter-spacing: 0.16em; text-transform: uppercase; white-space: nowrap;
+}
+.topo__lado a::after {
+  content: ''; position: absolute; left: 0; right: 0; bottom: -8px; height: 1px; background: var(--caramelo);
+  transform: scaleX(0); transition: transform 0.3s var(--curva);
+}
+.topo__lado a:hover::after { transform: none; }
+.topo__logo img { width: clamp(170px, 15vw, 220px); height: auto; }
+.topo__menu { display: none; }
+.topo__gaveta { display: none; }
 
-@media (max-width: 760px) {
-  .topo { padding: 16px 20px; gap: 16px; }
-  .topo__links { display: none; }
-  .topo__logo { font-size: 26px; }
-  .topo .botao { height: 40px; padding: 0 18px; font-size: 14px; }
+@media (max-width: 960px) {
+  :root { --topo-h: 68px; }
+  .topo__nav { grid-template-columns: 1fr auto; }
+  .topo__lado { display: none; }
+  .topo__logo img { width: 170px; }
+  .topo__menu {
+    display: grid; place-items: center; width: 44px; height: 44px; margin-right: -10px;
+    background: none; border: 0; cursor: pointer; color: var(--tinta);
+  }
+  .topo__tracos, .topo__tracos::before, .topo__tracos::after {
+    display: block; width: 22px; height: 2px; background: currentColor; transition: transform 0.3s var(--curva), opacity 0.2s;
+  }
+  .topo__tracos { position: relative; }
+  .topo__tracos::before, .topo__tracos::after { content: ''; position: absolute; left: 0; }
+  .topo__tracos::before { top: -7px; }
+  .topo__tracos::after { top: 7px; }
+  .topo__menu[aria-expanded='true'] .topo__tracos { background: transparent; }
+  .topo__menu[aria-expanded='true'] .topo__tracos::before { transform: translateY(7px) rotate(45deg); }
+  .topo__menu[aria-expanded='true'] .topo__tracos::after { transform: translateY(-7px) rotate(-45deg); }
+  .topo__gaveta:not([hidden]) {
+    display: grid; padding: 8px var(--margem) 22px; border-top: 1px solid var(--linha); background: var(--papel);
+  }
+  .topo__gaveta a {
+    padding: 14px 0; border-bottom: 1px solid var(--linha); text-decoration: none; color: var(--tinta);
+    font: 600 13px/1 var(--sans); letter-spacing: 0.18em; text-transform: uppercase; text-align: center;
+  }
 }

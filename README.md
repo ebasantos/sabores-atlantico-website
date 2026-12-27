@@ -12,7 +12,7 @@ npm run build    # gera dist/
 ```
 
 ## Site publicado
-https://ebasantos.github.io/sabores-atlantico-website/
+https://saboresdoatlantico.com.br/
 
 Para atualizar: `./publicar.sh` (roda o build e envia o `dist/` para a branch `gh-pages`).
 

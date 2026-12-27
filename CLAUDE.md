@@ -31,7 +31,7 @@ Etapas 1 e 2 podem rodar em paralelo.
 
 ## Convenções
 - Brief da marca: `docs/brand/brief.md` (resumo do `branding-book.pdf`). Ler antes de qualquer tarefa.
-- Stack (v3): Vite sem framework + GSAP + Lenis + Three.js. `index.html` tem o head e a ordem das seções (`<!-- @secao nome -->`); cada seção em `src/sections/nome.html|.css`; cores em papéis em `src/styles/base.css`. O pastel 3D é procedural (`src/gl/pastel.js`) e percorre a página pelas âncoras `data-palco`. Publicar: `./publicar.sh` (build + gh-pages).
+- Stack (v4, tradicional): Vite sem framework, sem 3D. `index.html` tem o head e a ordem das seções (`<!-- @secao nome -->`); cada seção em `src/sections/nome.html|.css`; cores e componentes (título chapéu + palavra manuscrita, botão, festão, moldura) em `src/styles/base.css`; `src/main.js` só faz menu, surgir ao rolar e vídeos. Fotos e vídeos do pastel em `public/assets/foto` e `public/assets/video` (da Pura Nata, que a Sabores revende, com autorização). A versão 3D anterior está no branch `v3-3d`. Build exige Node ≥ 20 (`PATH=/opt/homebrew/opt/node@24/bin:$PATH`). Publicar: `./publicar.sh` (build + gh-pages).
 - Caminhos de imagem nas seções sempre relativos (`assets/...`), nunca `/assets/...`: o site roda numa subpasta no GitHub Pages.
 - O código-base veio de um template pago (`site-template/`, fora do git): nunca commitar o template nem o prompt dele.
 - Nunca escrever "Pastéis de Belém" (marca registrada). Usar "pastel de nata".

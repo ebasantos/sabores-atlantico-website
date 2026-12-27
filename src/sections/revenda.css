@@ -1,32 +1,29 @@
-/* Revenda: três painéis em grade, de cantos redondos. O selo e a frase da linha no cobalto, o kit na nata com borda,
-   o chamado no caramelo. */
-.revenda { background: var(--fundo); padding: clamp(96px, 10vw, 160px) var(--margem) var(--vao); }
-.revenda__grade {
-  max-width: 1520px; margin: 0 auto;
-  display: grid; grid-template-columns: 1.05fr 1fr; grid-template-rows: auto auto; gap: var(--vao);
+.revenda {
+  position: relative; padding: clamp(90px, 11vw, 150px) 0; color: #E8EEFA;
+  background:
+    url('/assets/ilustra/azulejo.svg') 0 0 / 120px 120px,
+    var(--tinta);
+  background-blend-mode: soft-light, normal;
 }
-.revenda__painel { border-radius: var(--raio); padding: clamp(28px, 3.4vw, 56px); }
-.revenda__painel--selo {
-  grid-row: span 2; background: var(--tinta); color: var(--fundo);
-  display: grid; align-content: space-between; gap: 32px; min-height: min(78svh, 720px);
-}
-.revenda__selo { width: clamp(140px, 14vw, 210px); height: auto; }
-.revenda__titulo { font: 700 clamp(40px, 4.8vw, 88px)/1 var(--titulo); letter-spacing: -0.02em; text-wrap: balance; }
-.revenda__texto { margin-top: 18px; max-width: 34ch; font: 500 clamp(17px, 1.3vw, 21px)/1.5 var(--sans); opacity: 0.9; }
-.revenda__painel--kit { background: #FBF6EA; box-shadow: inset 0 0 0 2px rgba(30, 63, 143, 0.12); }
-.revenda__subtitulo { font: 700 clamp(26px, 2.2vw, 36px)/1.1 var(--titulo); }
-.revenda__lista { list-style: none; margin: 22px 0 0; padding: 0; display: grid; gap: 4px; }
-.revenda__lista li {
-  display: grid; grid-template-columns: 44px 1fr; align-items: baseline; padding: 12px 0;
-  border-top: 1.5px solid rgba(30, 63, 143, 0.14); font: 500 clamp(16px, 1.15vw, 19px)/1.4 var(--sans);
-}
-.revenda__lista span { font: 700 15px/1 var(--titulo); color: var(--caramelo); }
-.revenda__painel--chamado {
-  background: var(--caramelo); color: var(--tinta-2);
-  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 22px;
-}
-.revenda__chamado { font: 700 clamp(26px, 2.4vw, 40px)/1.08 var(--titulo); max-width: 15ch; }
-@media (max-aspect-ratio: 3/4) {
-  .revenda__grade { grid-template-columns: 1fr; }
-  .revenda__painel--selo { grid-row: auto; min-height: 0; }
+.revenda::before { content: ''; position: absolute; inset: 0; background: rgba(21, 44, 107, 0.86); }
+.revenda__miolo { position: relative; display: grid; grid-template-columns: 0.9fr 1.1fr; gap: clamp(48px, 7vw, 110px); align-items: center; }
+.revenda__moldura { width: min(100%, 440px); margin-inline: auto; aspect-ratio: 4 / 5; background: transparent; border-color: rgba(242, 210, 154, 0.6); }
+.revenda__moldura > div { height: 100%; }
+.revenda__texto { display: grid; gap: 22px; justify-items: start; }
+.revenda__titulo { justify-items: start; text-align: left; }
+.revenda__titulo .titulo__chapeu { padding-left: 0; }
+.revenda__titulo .titulo__chapeu::after { text-align: left; color: #F2D29A; }
+.revenda__titulo .titulo__script { color: #F2D29A; }
+.revenda__lema { font: 600 13px/1.4 var(--sans); letter-spacing: 0.24em; text-transform: uppercase; color: #fff; }
+.revenda__texto > p:not(.revenda__lema) { max-width: 500px; font-size: clamp(16px, 1.25vw, 18px); }
+.revenda__kit { list-style: none; display: grid; width: 100%; max-width: 520px; border-top: 1px solid rgba(255, 255, 255, 0.2); }
+.revenda__kit li { display: grid; grid-template-columns: 48px 1fr; padding: 13px 0; border-bottom: 1px solid rgba(255, 255, 255, 0.2); font-size: 15px; }
+.revenda__kit span { font: 600 12px/1.9 var(--sans); letter-spacing: 0.12em; color: #F2D29A; }
+
+@media (max-width: 860px) {
+  .revenda__miolo { grid-template-columns: 1fr; }
+  .revenda__moldura { width: min(80%, 340px); }
+  .revenda__texto, .revenda__titulo { justify-items: center; text-align: center; }
+  .revenda__titulo .titulo__chapeu::after { text-align: center; }
+  .revenda__kit li { text-align: left; }
 }

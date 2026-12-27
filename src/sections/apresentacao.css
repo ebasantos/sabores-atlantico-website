@@ -1,0 +1,7 @@
+.apresentacao { padding: clamp(80px, 10vw, 130px) 0 clamp(80px, 9vw, 120px); background: var(--fundo); }
+.apresentacao__miolo { display: grid; justify-items: center; gap: 26px; }
+.apresentacao__selo { width: clamp(150px, 15vw, 200px); height: auto; }
+.apresentacao__lema {
+  font: 600 clamp(13px, 1.2vw, 15px)/1 var(--sans); letter-spacing: 0.28em; text-transform: uppercase; color: var(--tinta);
+}
+.apresentacao__lema span { color: var(--caramelo); letter-spacing: 0; font-size: 1.3em; }

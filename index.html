@@ -5,19 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Pastel de Nata em Maringá | Sabores do Atlântico</title>
   <meta name="description" content="Pastel de nata artesanal em Maringá: massa folhada crocante e creme dourado, quentinho do forno. Descubra onde comprar ou seja revendedor oficial da marca.">
-  <link rel="canonical" href="https://[DOMINIO]/">
+  <link rel="canonical" href="https://saboresdoatlantico.com.br/">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#F7EFDD">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/favicon-32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/brand/favicon-180.png">
-  <link rel="preload" href="/fonts/dynapuff-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/pinyon-script-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="Sabores do Atlântico">
-  <meta property="og:url" content="https://[DOMINIO]/">
+  <meta property="og:url" content="https://saboresdoatlantico.com.br/">
   <meta property="og:title" content="Pastel de nata de verdade, aqui em Maringá | Sabores do Atlântico">
-  <meta property="og:description" content="Massa folhada que estala, creme que derrete e o topo caramelizado no ponto. O segredo é ser original. Prove ou seja revendedor oficial.">
-  <meta property="og:image" content="https://[DOMINIO]/assets/brand/og-image.jpg">
+  <meta property="og:description" content="Massa folhada que estala, creme que derrete e o topo caramelizado no ponto. A receita é ser original. Prove ou seja revendedor oficial.">
+  <meta property="og:image" content="https://saboresdoatlantico.com.br/assets/brand/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:type" content="image/jpeg">
@@ -25,29 +25,10 @@
   <!-- Twitter / X Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Pastel de nata de verdade, aqui em Maringá | Sabores do Atlântico">
-  <meta name="twitter:description" content="Massa folhada que estala, creme que derrete e o topo caramelizado no ponto. O segredo é ser original.">
-  <meta name="twitter:image" content="https://[DOMINIO]/assets/brand/og-image.jpg">
+  <meta name="twitter:description" content="Massa folhada que estala, creme que derrete e o topo caramelizado no ponto. A receita é ser original.">
+  <meta name="twitter:image" content="https://saboresdoatlantico.com.br/assets/brand/og-image.jpg">
   <meta name="twitter:image:alt" content="Pastel de nata partido ao meio com o creme escorrendo, ao lado do selo Sabores do Atlântico">
-  <!-- primeira pintura: a nata já no fundo e o nome no lugar, vazio (tom sobre tom). A folha do site vem em <link>
-       (segura a pintura até chegar), nunca pelo JS. Enquanto o pastel se monta (classe .carregando), o nome enche de
-       cobalto de baixo para cima; cheio, o pastel cai e o topo chega. Se o JS não subir em 6 s, a trava cai e a página
-       aparece inteira, sem o pastel. -->
-  <script>
-    (function () {
-      var d = document.documentElement;
-      d.classList.add('js', 'carregando');
-      if (matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.add('reduzido');
-      setTimeout(function () { if (!window.__saboresViva) d.classList.remove('js', 'carregando'); }, 6000);
-    })();
-  </script>
-  <style>
-    html { background: #F7EFDD; color: #1E3F8F; }
-    body { margin: 0; }
-    .palco { opacity: 0; }
-    .carregando { overflow: hidden; }
-    .carregando .topo { opacity: 0; }
-    .carregando .sbar { display: none; }
-  </style>
+  <script>document.documentElement.classList.add('js');</script>
   <link rel="stylesheet" href="/src/styles/site.css">
   <script type="application/ld+json">
   {
@@ -55,19 +36,19 @@
     "@graph": [
       {
         "@type": "Organization",
-        "@id": "https://[DOMINIO]/#organization",
+        "@id": "https://saboresdoatlantico.com.br/#organization",
         "name": "Sabores do Atlântico",
-        "url": "https://[DOMINIO]/",
+        "url": "https://saboresdoatlantico.com.br/",
         "logo": {
           "@type": "ImageObject",
-          "@id": "https://[DOMINIO]/#logo",
-          "url": "https://[DOMINIO]/assets/brand/selo-512.png",
+          "@id": "https://saboresdoatlantico.com.br/#logo",
+          "url": "https://saboresdoatlantico.com.br/assets/brand/selo-512.png",
           "width": 512,
           "height": 512,
           "caption": "Selo Sabores do Atlântico"
         },
-        "image": { "@id": "https://[DOMINIO]/#logo" },
-        "slogan": "O segredo é ser original.",
+        "image": { "@id": "https://saboresdoatlantico.com.br/#logo" },
+        "slogan": "A receita é ser original.",
         "description": "Produção e distribuição de pastel de nata e produtos portugueses (doces, salgados, vinhos e azeites) em Maringá-PR, para consumidores e revendedores.",
         "areaServed": { "@type": "Country", "name": "Brasil" },
         "sameAs": [
@@ -76,17 +57,17 @@
       },
       {
         "@type": "Bakery",
-        "@id": "https://[DOMINIO]/#bakery",
+        "@id": "https://saboresdoatlantico.com.br/#bakery",
         "name": "Sabores do Atlântico",
-        "url": "https://[DOMINIO]/",
+        "url": "https://saboresdoatlantico.com.br/",
         "image": [
-          "https://[DOMINIO]/assets/brand/og-image.jpg",
-          "https://[DOMINIO]/assets/img/nata-inteira.webp",
-          "https://[DOMINIO]/assets/img/nata-trio.webp"
+          "https://saboresdoatlantico.com.br/assets/brand/og-image.jpg",
+          "https://saboresdoatlantico.com.br/assets/img/nata-inteira.webp",
+          "https://saboresdoatlantico.com.br/assets/img/nata-trio.webp"
         ],
-        "logo": { "@id": "https://[DOMINIO]/#logo" },
-        "description": "Pastel de nata artesanal, com massa folhada crocante e creme de ovos, além de bolinho de bacalhau, vinhos e azeites portugueses. O segredo é ser original.",
-        "slogan": "O segredo é ser original.",
+        "logo": { "@id": "https://saboresdoatlantico.com.br/#logo" },
+        "description": "Pastel de nata artesanal, com massa folhada crocante e creme de ovos, além de bolinho de bacalhau, vinhos e azeites portugueses. A receita é ser original.",
+        "slogan": "A receita é ser original.",
         "servesCuisine": ["Portuguesa", "Doces portugueses"],
         "telephone": "[TELEFONE]",
         "address": {
@@ -101,41 +82,41 @@
           { "@type": "City", "name": "Maringá" },
           { "@type": "Country", "name": "Brasil" }
         ],
-        "parentOrganization": { "@id": "https://[DOMINIO]/#organization" },
+        "parentOrganization": { "@id": "https://saboresdoatlantico.com.br/#organization" },
         "sameAs": [
           "[INSTAGRAM]"
         ]
       },
       {
         "@type": "WebSite",
-        "@id": "https://[DOMINIO]/#website",
-        "url": "https://[DOMINIO]/",
+        "@id": "https://saboresdoatlantico.com.br/#website",
+        "url": "https://saboresdoatlantico.com.br/",
         "name": "Sabores do Atlântico",
         "inLanguage": "pt-BR",
-        "publisher": { "@id": "https://[DOMINIO]/#organization" }
+        "publisher": { "@id": "https://saboresdoatlantico.com.br/#organization" }
       },
       {
         "@type": "WebPage",
-        "@id": "https://[DOMINIO]/#webpage",
-        "url": "https://[DOMINIO]/",
+        "@id": "https://saboresdoatlantico.com.br/#webpage",
+        "url": "https://saboresdoatlantico.com.br/",
         "name": "Pastel de Nata em Maringá | Sabores do Atlântico",
         "description": "Pastel de nata artesanal em Maringá: massa folhada crocante e creme dourado, quentinho do forno. Descubra onde comprar ou seja revendedor oficial da marca.",
         "inLanguage": "pt-BR",
-        "isPartOf": { "@id": "https://[DOMINIO]/#website" },
-        "about": { "@id": "https://[DOMINIO]/#bakery" },
+        "isPartOf": { "@id": "https://saboresdoatlantico.com.br/#website" },
+        "about": { "@id": "https://saboresdoatlantico.com.br/#bakery" },
         "primaryImageOfPage": {
           "@type": "ImageObject",
-          "url": "https://[DOMINIO]/assets/brand/og-image.jpg",
+          "url": "https://saboresdoatlantico.com.br/assets/brand/og-image.jpg",
           "width": 1200,
           "height": 630
         }
       },
       {
         "@type": "FAQPage",
-        "@id": "https://[DOMINIO]/#faq",
-        "url": "https://[DOMINIO]/#faq",
+        "@id": "https://saboresdoatlantico.com.br/#faq",
+        "url": "https://saboresdoatlantico.com.br/#faq",
         "inLanguage": "pt-BR",
-        "isPartOf": { "@id": "https://[DOMINIO]/#webpage" },
+        "isPartOf": { "@id": "https://saboresdoatlantico.com.br/#webpage" },
         "mainEntity": [
           {
             "@type": "Question",
@@ -192,35 +173,34 @@
   </script>
 </head>
 <body>
-  <a class="pular" href="#manifesto">Pular a abertura</a>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
   <!-- @secao topo -->
 
-  <main>
+  <main id="conteudo">
     <!-- @secao hero -->
 
-    <!-- @secao manifesto -->
+    <!-- @secao apresentacao -->
 
-    <!-- @secao letreiro -->
+    <!-- @secao historia -->
 
-    <!-- @secao dia -->
+    <!-- @secao receita -->
 
-    <!-- @secao carta -->
+    <!-- @secao pastel -->
+
+    <!-- @secao natapura -->
+
+    <!-- @secao especialidades -->
 
     <!-- @secao revenda -->
-
-    <!-- @secao adesivos -->
 
     <!-- @secao onde -->
 
     <!-- @secao faq -->
-
-    <!-- @secao frase -->
   </main>
 
   <!-- @secao rodape -->
 
-  <canvas class="palco" aria-hidden="true"></canvas>
   <script type="module" src="/src/main.js"></script>
 </body>
 </html>

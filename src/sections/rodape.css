@@ -1,69 +1,18 @@
-/* Rodapé: "Até amanhã, na Hazel." no alto à esquerda, os links à direita e o nome gigante saindo pelo pé da tela. No
-   vão do nome, a xícara pousada no pires (no canvas), como no hero. Sem faixa de créditos. */
-.rodape {
-  /* o nome do rodapé é "Atlântico": a tinta dele em DynaPuff 700 tem 4,858 em de largura */
-  --nome: calc((100vw - 2 * var(--margem)) / 4.858);
-  --sai: 0.14; /* quanto da linha de base do nome fica abaixo do pé da tela (em) */
-  --linha: calc((0.83 - var(--sai)) * var(--nome)); /* o alto do t e do acento do â, do pé da tela */
-  --folga: calc(0.02 * var(--nome));
-  /* a xícara no pires: com a inclinação do hero (e o mouse no pé da tela, que a inclina mais), a borda da frente do
-     pires desce até 5,6 k abaixo do meio do bojo (medido: 5,0 k com o mouse no meio, 5,5 k com ele no pé), e a borda
-     de trás da xícara fica 4,28 k acima; o vapor pede mais uns 5 k de céu até o texto do alto. O --k ainda reparte
-     10,9 k: o 1 k que sobra fica de céu para o vapor */
-  --k: min(0.085 * var(--nome), (100svh - var(--linha) - var(--folga) - 330px) / 9.6);
-  --cy: calc(100% - var(--linha) - var(--folga) - 5 * var(--k));
-  --cx: 50%; /* o pires fica acima do alto de todas as letras: no meio da página, alinhado com a frase */
-  position: relative; height: 100vh; height: 100svh; min-height: 560px;
-  background: var(--fundo); color: var(--tinta); overflow: clip;
-}
-/* por cima do canvas (z-index 4, como a frase): em pé, o título e os links sobem pela coluna da xícara, parada na
-   altura do pouso, e passam na frente dela, nunca atrás */
-.rodape__topo {
-  position: absolute; z-index: 4; left: var(--margem); right: var(--margem); top: clamp(96px, 13svh, 140px);
-  display: flex; justify-content: space-between; align-items: flex-start; gap: 32px;
-}
-.rodape__titulo { font: 700 clamp(40px, 4.4vw, 64px)/1.02 var(--titulo); letter-spacing: -0.025em; }
-.rodape__links { display: grid; justify-items: end; gap: 12px; font: 600 17px/1.2 var(--sans); }
-/* no hover o link acende e um fio corre por baixo, da esquerda, 3 px abaixo da letra. A caixa passa 11 px acima e
-   abaixo da letra (no celular, o toque pega mais de 40 px) sem mexer no desenho: o padding volta pela margem negativa
-   (menos os 3 px do fio, que já contavam no espaço entre os links) */
-.rodape__links a {
-  padding: 11px 6px; margin: -11px -6px -8px; text-decoration: none; border-radius: 6px; opacity: 0.78;
-  background: linear-gradient(currentColor, currentColor) 6px calc(100% - 8px) / 0 1.5px no-repeat;
-  transition: opacity 0.25s, background-size 0.45s var(--curva), transform 0.25s var(--curva);
-}
-@media (hover: hover) { .rodape__links a:hover { opacity: 1; background-size: calc(100% - 12px) 1.5px; } }
-.rodape__links a:active { transform: translateY(1px); }
-.rodape__links a:focus-visible { outline: 2px solid var(--tinta); outline-offset: 0; }
-/* o nome de margem a margem, como no hero, com a linha de base --sai abaixo do pé da tela */
-.rodape__nome {
-  position: absolute; left: 0; right: 0; bottom: calc(-1 * (var(--sai) + 0.1) * var(--nome));
-  padding-left: calc(var(--margem) - 0.015em);
-  font: 700 var(--nome)/0.92 var(--titulo); letter-spacing: 0; white-space: nowrap; user-select: none;
-}
-.rodape__xicara {
-  position: absolute; left: var(--cx); top: var(--cy); width: calc(9.5 * var(--k)); aspect-ratio: 1;
-  transform: translate(-50%, -50%); pointer-events: none;
-}
-
-/* em pé: o vão do nome é estreito para o pires, então a xícara pousa em cima da palavra inteira (acima do H e do l) */
-@media (max-aspect-ratio: 3/4) {
-  .rodape {
-    --sai: 0.1; min-height: 0; --cx: 50%;
-    --linha: calc((0.83 - var(--sai)) * var(--nome));
-    --folga: 14px;
-    --k: min(5.4vw, (100svh - var(--linha) - var(--folga) - 300px) / 9.6);
-  }
-  .rodape__topo { display: grid; gap: 22px; justify-content: start; top: 92px; }
-  .rodape__titulo { font-size: clamp(34px, 10vw, 44px); }
-  .rodape__links { justify-items: start; display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 16px; }
-}
-
-/* a faixa legal no pé, por cima do nome: o CNPJ e o crédito de quem fez o site */
+.rodape { position: relative; background: var(--tinta-2); color: #DCE3F4; padding-top: clamp(70px, 8vw, 100px); }
+.rodape__miolo { display: grid; justify-items: center; gap: 26px; text-align: center; padding-bottom: 50px; }
+.rodape__selo { width: 130px; height: auto; }
+.rodape__frase { font: 600 13px/1.4 var(--sans); letter-spacing: 0.24em; text-transform: uppercase; color: #fff; }
+.rodape__frase span { display: block; margin-top: 4px; font: 400 clamp(38px, 4vw, 52px)/1.1 var(--script); letter-spacing: 0; text-transform: none; color: #F2D29A; }
+.rodape__links { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 28px; padding: 20px 0; border-block: 1px solid rgba(255, 255, 255, 0.16); width: min(100%, 860px); }
+.rodape__links a { text-decoration: none; font: 600 12px/1.6 var(--sans); letter-spacing: 0.18em; text-transform: uppercase; color: #fff; }
+.rodape__links a:hover { color: #F2D29A; }
+.rodape__contato { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 14px; font-size: 14.5px; }
+.rodape__contato a { color: #fff; }
+.rodape__contato span[aria-hidden] { color: var(--caramelo); }
 .rodape__legal {
-  position: absolute; z-index: 5; left: var(--margem); right: var(--margem); top: clamp(16px, 3svh, 28px);
-  display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap;
-  font: 500 13px/1.4 var(--sans); opacity: 0.7;
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 24px;
+  padding: 18px var(--margem); border-top: 1px solid rgba(255, 255, 255, 0.12); font-size: 13px; color: #AEBADB;
 }
-.rodape__credito { display: inline-flex; align-items: center; gap: 6px; text-decoration: none; }
-@media (hover: hover) { .rodape__credito:hover { text-decoration: underline; } }
+.rodape__credito { display: inline-flex; align-items: center; gap: 8px; color: #fff; text-decoration: none; }
+.rodape__credito:hover { color: #F2D29A; }
+@media (max-width: 600px) { .rodape__legal { justify-content: center; text-align: center; } }

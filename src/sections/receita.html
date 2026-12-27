@@ -1,0 +1,50 @@
+<section class="receita" id="receita" aria-labelledby="receita-titulo">
+  <!-- faixa de foto de ponta a ponta com o título por cima, recortada em festão em cima e embaixo -->
+  <div class="receita__faixa">
+    <span class="festao festao--topo" style="--festao: var(--papel)" aria-hidden="true"></span>
+    <img class="receita__fundo" src="/assets/foto/foto-forno.webp" alt="" width="1080" height="680" loading="lazy" decoding="async">
+    <h2 class="titulo titulo--claro" id="receita-titulo" data-surge>
+      <span class="titulo__chapeu">Como nasce um</span>
+      <span class="titulo__script">Pastel de Nata</span>
+    </h2>
+    <span class="festao festao--pe" style="--festao: var(--fundo)" aria-hidden="true"></span>
+  </div>
+
+  <div class="miolo receita__miolo">
+    <!-- o vídeo do preparo numa moldura em arco; ao lado, os quatro passos da receita tradicional -->
+    <figure class="receita__video moldura moldura--arco" data-surge>
+      <div>
+        <video muted loop playsinline preload="none" poster="/assets/video/nata-forno.jpg" aria-label="Vídeo: o creme sendo batido, despejado nas forminhas e os pastéis saindo do forno" data-video>
+          <source src="/assets/video/nata-forno.mp4" type="video/mp4">
+        </video>
+      </div>
+    </figure>
+
+    <ol class="receita__passos">
+      <li class="receita__passo" data-surge>
+        <img src="/assets/foto/foto-massa-rolo.webp" alt="Rolo de massa folhada amarela mostrando as camadas em espiral" width="720" height="530" loading="lazy" decoding="async">
+        <span class="receita__num">I</span>
+        <h3>A massa folhada</h3>
+        <p>Camadas e mais camadas de massa e manteiga, enroladas em espiral. É daqui que vem o estalo da primeira mordida.</p>
+      </li>
+      <li class="receita__passo" data-surge style="--atraso: .1s">
+        <img src="/assets/foto/foto-forminhas.webp" alt="Discos de massa folhada colocados em forminhas de metal" width="1080" height="820" loading="lazy" decoding="async">
+        <span class="receita__num">II</span>
+        <h3>A forminha</h3>
+        <p>Cada disco de massa é aberto na forminha, das bordas para cima, até virar a casquinha fina que segura o creme.</p>
+      </li>
+      <li class="receita__passo" data-surge>
+        <img src="/assets/foto/foto-recheio.webp" alt="Creme de nata sendo despejado nas forminhas de massa" width="1080" height="680" loading="lazy" decoding="async">
+        <span class="receita__num">III</span>
+        <h3>O creme</h3>
+        <p>Gemas, açúcar e leite: o creme da tradição conventual portuguesa, despejado ainda líquido em cada casquinha.</p>
+      </li>
+      <li class="receita__passo" data-surge style="--atraso: .1s">
+        <img src="/assets/foto/foto-forno.webp" alt="Pastéis de nata dourando dentro do forno" width="1080" height="680" loading="lazy" decoding="async">
+        <span class="receita__num">IV</span>
+        <h3>O forno</h3>
+        <p>Forno bem quente até a massa dourar e o topo ganhar as manchinhas caramelizadas que todo mundo reconhece.</p>
+      </li>
+    </ol>
+  </div>
+</section>

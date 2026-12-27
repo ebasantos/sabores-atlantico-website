@@ -37,7 +37,7 @@ Fonte: `docs/brand/branding-book.pdf` (Rebranding 2026). Este arquivo é o resum
 **Tom de voz**: "um bom anfitrião português: caloroso, simples e orgulhoso da origem". Personalidade: autêntica (sem caricatura), acolhedora, confiável, prática.
 
 **Slogans**:
-- Principal: "O segredo é ser original." (antes: "Portugal e Brasil no mesmo sabor.", trocado em dez/2026)
+- Principal: "A receita é ser original." (antes: "Portugal e Brasil no mesmo sabor.", trocado em dez/2026)
 - Revendedores: "Portugal, na medida certa."
 - Selo/embalagens: "De Portugal para o Brasil."
 - Redes/doces: "Tradição portuguesa, do forno para você."

@@ -1,11 +1,30 @@
-<header class="topo">
-  <a class="topo__logo" href="#inicio" aria-label="Sabores do Atlântico, voltar ao início">
-    <img src="/assets/brand/logo-horizontal.webp" alt="" width="1575" height="448" decoding="async">
-  </a>
-  <nav class="topo__links" aria-label="Seções">
-    <a href="#historia">A história</a>
-    <a href="#produtos">Produtos</a>
-    <a href="#revenda">Revenda</a>
+<header class="topo" id="inicio">
+  <!-- menu clássico: a logo no meio, três links de cada lado; no celular, a logo e o botão do menu -->
+  <nav class="topo__nav" aria-label="Principal">
+    <ul class="topo__lado topo__lado--esq">
+      <li><a href="#historia">História</a></li>
+      <li><a href="#receita">A receita</a></li>
+      <li><a href="#especialidades">Produtos</a></li>
+    </ul>
+    <a class="topo__logo" href="#inicio" aria-label="Sabores do Atlântico, voltar ao início">
+      <img src="/assets/brand/logo-horizontal.webp" alt="" width="1575" height="448" decoding="async">
+    </a>
+    <ul class="topo__lado topo__lado--dir">
+      <li><a href="#revenda">Revenda</a></li>
+      <li><a href="#onde">Onde comprar</a></li>
+      <li><a href="#faq">Dúvidas</a></li>
+    </ul>
+    <button class="topo__menu" type="button" aria-expanded="false" aria-controls="topo-gaveta">
+      <span class="oculto">Abrir o menu</span><span class="topo__tracos" aria-hidden="true"></span>
+    </button>
   </nav>
-  <a class="botao topo__botao" href="#onde">Onde comprar</a>
+  <div class="topo__gaveta" id="topo-gaveta" hidden>
+    <a href="#historia">História</a>
+    <a href="#receita">A receita</a>
+    <a href="#pura-nata">Pura Nata</a>
+    <a href="#especialidades">Produtos</a>
+    <a href="#revenda">Revenda</a>
+    <a href="#onde">Onde comprar</a>
+    <a href="#faq">Dúvidas</a>
+  </div>
 </header>

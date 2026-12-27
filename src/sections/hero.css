@@ -1,140 +1,31 @@
-/* Hero: o creme claro chapado, o nome em chocolate de margem a margem no pé da tela e a xícara (no canvas) pousada no
-   vão do nome, entre o H e o l, logo acima do "aze". Ela nunca cobre letra: o nome se lê inteiro. */
 .hero {
-  --pe: var(--margem); /* do pé da tinta ao pé da tela: a mesma margem dos lados */
-  --alto: max(100svh, 560px);
-  position: relative; height: 100vh; height: 100svh; min-height: 560px;
-  background: var(--fundo); overflow: clip;
+  position: relative; display: grid; place-items: center; overflow: hidden; isolation: isolate;
+  min-height: calc(100svh - var(--topo-h)); max-height: 980px; padding: 80px var(--margem) 110px;
+  background: var(--tinta-2);
 }
-/* Chillax 700, em em: a tinta de "Hazel" vai de 0,08 (o H) a 2,805 (o l) na horizontal e de 0,73 acima da linha de
-   base (o l) a 0,015 abaixo (a barriga do a e do e). Numa caixa de 0,92 em, a base fica a 0,785 em do topo: a tinta
-   ocupa de 0,055 a 0,8 da caixa. O "aze" sobe 0,52 acima da base. A base assenta a --pe do pé da tela. */
-.hero__nome {
-  position: absolute; left: 0; right: 0; bottom: calc(var(--pe) - 0.1em);
-  font: 700 var(--nome)/0.92 var(--titulo); letter-spacing: 0;
-  white-space: nowrap; user-select: none;
+.hero__video {
+  position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; object-position: 50% 55%;
 }
-.hero__vazio, .hero__cheio { display: block; padding-left: calc(var(--margem) - 0.01em); }
-.hero__vazio { color: var(--vazio); }
-.hero__cheio {
-  position: absolute; inset: 0; color: var(--tinta);
-  /* enche de baixo para cima: 0 = vazio, 1 = cheio (sem JS, cheio) */
-  clip-path: inset(calc(0.039em + 0.794em * (1 - var(--cheio, 1))) 0 0 0);
+.hero__veu {
+  position: absolute; inset: 0; z-index: -1;
+  background:
+    radial-gradient(ellipse 60% 55% at 50% 48%, rgba(14, 26, 60, 0.55), rgba(14, 26, 60, 0.2) 70%),
+    linear-gradient(rgba(14, 26, 60, 0.25), rgba(14, 26, 60, 0.45));
 }
-.js .hero__cheio { --cheio: 0; }
-.js.pronto .hero__cheio { --cheio: 1; }
-
-/* Âncora da xícara: o centro é o meio do bojo e a largura vale 9,5 cm de cena (k = px por cm). Com a inclinação do
-   hero, o pé fica 3,94 k abaixo do meio do bojo e a borda de trás 4,28 k acima. O pé assenta logo acima do "aze" e
-   o bojo fica no eixo da página, a alça para a direita; o vão entre o H (a tinta acaba em 0,715 em) e o l (começa em
-   2,625 em) é largo o bastante. O tamanho sai do nome; em tela baixa, encolhe para a borda não passar do teto.
-   As medidas moram no .hero: a xícara e o café da manhã no ar (.hero__ar) partem do mesmo ponto (--cx, --cy). */
-.hero {
-  --linha: calc(var(--pe) + 0.63 * var(--nome)); /* o alto do "ore" (altura de x da DynaPuff), do pé da tela */
-  --folga: calc(0.03 * var(--nome));
-  --teto: calc(70px + 7svh);
-  --k: min(0.12 * var(--nome), (var(--alto) - var(--linha) - var(--folga) - var(--teto)) / 6.3);
-  --cx: calc(var(--margem) + 2.75 * var(--nome));
-  --cy: calc(100% - var(--linha) - var(--folga) - 2.75 * var(--k));
+.hero__conteudo { display: grid; justify-items: center; gap: 22px; text-align: center; color: #fff; }
+.hero .titulo__chapeu { font-size: clamp(16px, 1.9vw, 24px); }
+.hero .titulo__chapeu::after { color: #F2D29A; }
+.hero .titulo__script { font-size: clamp(72px, 11vw, 168px); text-shadow: 0 2px 30px rgba(0, 0, 0, 0.25); }
+.hero__linha { font: 500 clamp(13px, 1.1vw, 15px)/1.4 var(--sans); letter-spacing: 0.22em; text-transform: uppercase; opacity: 0.92; }
+.hero__botoes { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 8px; }
+.hero__descer {
+  position: absolute; left: 50%; bottom: 34px; translate: -50% 0; color: #fff; opacity: 0.85;
+  animation: descer 2.4s ease-in-out infinite;
 }
-.hero__xicara {
-  position: absolute; left: var(--cx); top: var(--cy);
-  width: calc(9.5 * var(--k)); aspect-ratio: 1;
-  transform: translate(-50%, -50%);
-  pointer-events: none;
-}
-.pode-girar .hero__xicara { pointer-events: auto; cursor: grab; touch-action: pan-y; }
-
-/* O café da manhã no ar (src/motion/ar.js): cada peça centrada em (--x, --y) k do meio do bojo, com --w k de largura
-   e --r de giro. As da frente passam por cima do canvas da xícara (z-index 4), as .atras por baixo (2). Nenhuma cobre
-   letra do nome parada: todas ficam acima do alto do H (2,6 k abaixo do meio do bojo) e do l (2,05 k). Na primeira
-   pintura com JS nascem invisíveis: a abertura as traz. */
-.hero__ar { position: absolute; left: var(--cx); top: var(--cy); width: 0; height: 0; pointer-events: none; }
-.peca {
-  position: absolute; left: calc(var(--x) * var(--k)); top: calc(var(--y) * var(--k));
-  width: calc(var(--w) * var(--k)); height: auto; max-width: none;
-  transform: translate(-50%, -50%) rotate(var(--r, 0deg));
-  z-index: 4; will-change: transform; user-select: none; -webkit-user-drag: none;
-}
-.peca.atras { z-index: 2; }
-.js .peca { opacity: 0; }
-.peca--cana { --x: -9.2; --y: -1.7; --w: 5.4; --r: -12deg; }
-.peca--azeite { --x: -14.4; --y: -3.6; --w: 2.2; --r: -10deg; }
-.peca--azulejo-a { --x: -7.2; --y: -5.2; --w: 1.8; --r: 14deg; }
-.peca--azulejo-b { --x: 7.1; --y: -5.6; --w: 1.45; --r: -18deg; }
-.peca--gemas { --x: 9.1; --y: -1.2; --w: 4.2; --r: 8deg; }
-.peca--vinho { --x: 12; --y: -4.6; --w: 1.9; --r: 12deg; }
-/* os brilhos: estrelinhas de quatro pontas em volta do sol, piscando (escala, que soma com o transform do ar.js) */
-.peca--b1 { --x: -4.4; --y: -6.1; --w: 0.75; --d: 0s; }
-.peca--b2 { --x: 4.6; --y: -6.0; --w: 0.55; --d: -0.9s; }
-.peca--b3 { --x: -11.9; --y: -5.6; --w: 0.5; --d: -1.7s; }
-.peca--b4 { --x: 6.8; --y: 1.4; --w: 0.6; --d: -0.4s; }
-.peca--b5 { --x: -6.6; --y: 1.2; --w: 0.5; --d: -2.1s; }
-@keyframes brilha { 0%, 100% { scale: 1; } 50% { scale: 0.45; } }
-.js.pronto .peca--brilho { animation: brilha 2.8s ease-in-out var(--d) infinite; }
-.reduzido .peca--brilho { animation: none; }
-
-/* O sol: um disco dourado centrado no pastel (raio 5,2 k), que se põe atrás do nome, e o anel de texto em volta
-   (5,8 k), girando devagar. O SVG tem 200 unidades = 12,8 k. Na abertura ele nasce: sobe de trás do nome e cresce. */
-.hero__sol {
-  position: absolute; left: var(--cx); top: var(--cy); z-index: 0;
-  width: calc(12.8 * var(--k)); aspect-ratio: 1; transform: translate(-50%, -50%); pointer-events: none;
-}
-.hero__sol svg { display: block; width: 100%; height: 100%; overflow: visible; }
-.hero__sol text { font: 600 6.3px var(--sans); fill: var(--tinta); }
-.hero__anel { transform-box: view-box; transform-origin: 0 0; /* o (0,0) do viewBox é o meio */ animation: anel 60s linear infinite; }
-@keyframes anel { to { rotate: 360deg; } }
-.reduzido .hero__anel { animation: none; }
-.reduzido .hero__sol svg, .reduzido .hero__intro { transition: none; }
-.js .hero__sol svg { translate: 0 22%; scale: 0.7; opacity: 0; transition: translate 1.6s var(--curva), scale 1.6s var(--curva), opacity 0.8s; }
-.js.pronto .hero__sol svg { translate: 0 0; scale: 1; opacity: 1; }
-
-/* A chamada, no canto livre à esquerda: do alto do b (0,79 em) para cima, até antes do azeite no ar. Entra depois que
-   o nome enche, com o pastel caindo. */
-.hero__intro {
-  position: absolute; z-index: 4; left: var(--margem);
-  bottom: calc(var(--pe) + 0.86 * var(--nome) + clamp(16px, 3svh, 40px));
-  width: min(360px, calc(var(--cx) - 16 * var(--k) - var(--margem)));
-}
-.hero__chapeu {
-  display: inline-block; padding: 7px 12px 6px; border-radius: 999px; background: var(--tinta); color: var(--fundo);
-  font: 600 11px/1 var(--sans); letter-spacing: 0.1em; text-transform: uppercase; white-space: nowrap;
-}
-.hero__texto { margin-top: 16px; font: 500 clamp(15px, 1.15vw, 18px)/1.5 var(--sans); color: var(--tinta); text-wrap: pretty; }
-.hero__botoes { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
-.js .hero__intro { opacity: 0; translate: 0 18px; transition: opacity 0.8s 0.9s, translate 1.1s var(--curva) 0.9s; }
-.js.pronto .hero__intro { opacity: 1; translate: 0 0; }
-
-/* Em pé: o vão do nome é estreito para a xícara, então ela sobe para cima da palavra inteira (o pé acima do H e do
-   l), maior, com bojo e alça no meio da página. A altura segue a tela, sem piso em px (no iPhone, 100svh ≈ 660); o
-   teto guarda um quarto da tela para o céu do café da manhã, e em telefone baixo a xícara encolhe para ele caber. */
-@media (max-aspect-ratio: 3/4) {
-  .hero {
-    --pe: 24px; --alto: 100svh; min-height: 0;
-    --linha: calc(var(--pe) + 0.79 * var(--nome)); /* o alto do b */
-    --folga: 18px;
-    --teto: calc(64px + 6svh + 0.24 * var(--alto));
-    --k: min(7.2vw, (var(--alto) - var(--linha) - var(--folga) - var(--teto)) / 6.3);
-    --cx: 50%;
-    /* o céu: do pé do topo (84 px) até a borda de trás da xícara, em px (a altura do hero é 100svh) */
-    --ceu: calc(var(--alto) - var(--linha) - var(--folga) - 6.3 * var(--k) - 84px);
-  }
-  /* --f: a altura no céu (0 na borda da xícara, 1 no pé do topo); o tamanho encolhe quando o céu é baixo */
-  .hero .peca {
-    top: calc(-3.56 * var(--k) - var(--f, 0.5) * var(--ceu));
-    width: min(calc(var(--w) * var(--k)), calc(var(--w) * var(--ceu) / 10));
-  }
-  .peca--cana { --x: -3.6; --f: 0.55; --w: 5.6; --r: -12deg; }
-  .peca--gemas { --x: 4.5; --f: 0.42; --w: 4.2; --r: 8deg; }
-  .peca--vinho { --x: 5.6; --f: 0.86; --w: 2; --r: 12deg; }
-  .peca--azeite { --x: -6.3; --f: 0.3; --w: 1.8; --r: -10deg; }
-  .peca--azulejo-a { --x: 0.6; --f: 0.95; --w: 1.6; --r: 14deg; }
-  .peca--azulejo-b { --x: 1.6; --f: 0.6; --w: 1.2; --r: -18deg; }
-  .peca--b1 { --x: -1.4; --f: 0.7; --w: 0.6; }
-  .peca--b2 { --x: 3.2; --f: 0.5; --w: 0.5; }
-  .peca--b3 { --x: -5.2; --f: 0.9; --w: 0.45; }
-  .peca--b4 { --x: 5.9; --f: 0.35; --w: 0.5; }
-  .peca--b5 { --x: -5.6; --f: 0.4; --w: 0.45; }
-  /* em pé, a chamada não cabe no hero: o céu é do café da manhã */
-  .hero__intro { display: none; }
+@keyframes descer { 50% { transform: translateY(6px); } }
+@media (prefers-reduced-motion: reduce) { .hero__descer { animation: none; } }
+@media (max-width: 600px) {
+  .hero { padding-bottom: 96px; }
+  .hero__botoes { flex-direction: column; width: 100%; max-width: 320px; }
+  .hero__linha { letter-spacing: 0.14em; }
 }

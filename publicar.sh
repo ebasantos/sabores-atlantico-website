@@ -15,4 +15,4 @@ git commit -qm "Publica o site ($(date +%Y-%m-%d))"
 git push -f "$REMOTO" gh-pages:gh-pages
 cd - >/dev/null
 rm -rf "$TMP"
-echo "Publicado: https://ebasantos.github.io/sabores-atlantico-website/"
+echo "Publicado: https://saboresdoatlantico.com.br/"
